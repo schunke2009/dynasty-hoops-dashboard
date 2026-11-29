@@ -15,6 +15,11 @@ Stdlib only. Typical use:
     python3 tools/wire_watch.py                 # live + finished games today
     python3 tools/wire_watch.py --live-only     # only games in progress
     python3 tools/wire_watch.py --json out.json # machine-readable copy
+    python3 tools/wire_watch.py --watch         # poll all night, push alerts
+
+--watch is what the GitHub workflow runs: it polls every minute while games
+are live and fires one alert per player the moment an unrostered player
+reaches --alert-points (default 20) or --alert-fp fantasy points (default 30).
 """
 
 import argparse
@@ -23,6 +28,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 import urllib.error
 import urllib.request
@@ -285,6 +291,121 @@ def fmt_line(l):
     return s + " | %d-%d FG | %d min" % (l["fgm"], l["fga"], l["min"])
 
 
+# -------------------------------------------------------------------- watch
+
+def seen_today(day):
+    """Alerts already filed for this slate, so a restarted run stays quiet."""
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not token or not repo:
+        return set()
+    url = ("https://api.github.com/repos/%s/issues?state=all&per_page=100"
+           "&since=%sT00:00:00Z" % (repo, day))
+    req = urllib.request.Request(url, headers={
+        "Authorization": "Bearer " + token,
+        "Accept": "application/vnd.github+json", "User-Agent": "wire-watch"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            titles = [i["title"] for i in json.load(r)]
+    except (urllib.error.URLError, ValueError, OSError) as e:
+        print("could not read earlier alerts: %s" % e, file=sys.stderr)
+        return set()
+    prefix = "Wire alert %s: " % day
+    return {t[len(prefix):].split(" (")[0] for t in titles if t.startswith(prefix)}
+
+
+def send_alert(p, day, why, age):
+    import brownie_monitor as notify   # shares the repo's issue + push plumbing
+    g, l = p["game"], p["line"]
+    title = "Wire alert %s: %s (%s) %s" % (day, p["name"], p["team"], why)
+    status = "%s@%s %d-%d, %s" % (g["away"], g["home"], g["away_score"],
+                                  g["home_score"], g["detail"])
+    message = "%s. %s. %s" % (fmt_line(l), status, " · ".join(p["flags"]) or "no flags")
+    link = "https://www.espn.com/nba/boxscore/_/gameId/%s" % g["id"]
+    body = ("**%s** (%s, %s) is unrostered in %s and is going off.\n\n"
+            "- Line: %s\n- Game: %s\n- %.1f fantasy points now%s\n- Notes: %s\n"
+            "- Box score: %s\n\nRoster cache is %s old: check he is still "
+            "available in Yahoo before you celebrate.\n" % (
+                p["name"], p["team"], p["pos"], p["league"], fmt_line(l), status,
+                p["fp"], ", on pace for ~%.0f" % p["proj_fp"] if g["state"] == "in" else "",
+                " · ".join(p["flags"]) or "none", link,
+                "%.0fh" % age if age is not None else "an unknown time"))
+    print("ALERT: " + title + " | " + message, flush=True)
+    notify.push_alert(title, message, link)
+    notify.open_issue(title, body)
+
+
+def watch(args, roster_data, owned, age):
+    deadline = time.time() + args.max_hours * 3600
+    alerted, seeded_day = set(), None
+    while time.time() < deadline:
+        try:
+            board = fetch_json(SCOREBOARD)
+            day = (board.get("day") or {}).get("date") or datetime.now(
+                timezone.utc).strftime("%Y-%m-%d")
+            events = board.get("events", [])
+            games = [parse_game(e) for e in events]
+        except (urllib.error.URLError, ValueError, KeyError, TimeoutError) as e:
+            print("scoreboard failed (%s), retrying" % e, flush=True)
+            time.sleep(args.interval)
+            continue
+        if day != seeded_day:
+            alerted, seeded_day = seen_today(day), day
+        live = [g for g in games if g["state"] == "in"]
+        if not live:
+            tips = []
+            for e, g in zip(events, games):
+                if g["state"] == "pre":
+                    try:
+                        tips.append(datetime.fromisoformat(e["date"].replace("Z", "+00:00")))
+                    except (KeyError, ValueError):
+                        pass
+            if not tips:
+                print("No games live or still to come. Done for the night.")
+                return
+            wait = (min(tips) - datetime.now(timezone.utc)).total_seconds()
+            if wait > args.idle_exit_minutes * 60:
+                print("Next tip is %.0f min away; leaving it to a later run." % (wait / 60))
+                return
+            print("Nothing live yet, next tip in %.0f min" % max(wait / 60, 0), flush=True)
+            if args.once:
+                return
+            time.sleep(min(max(wait, 30), 300))
+            continue
+
+        fired = 0
+        for g in live:
+            try:
+                box = parse_box(fetch_json(SUMMARY.format(g["id"])), g)
+            except (urllib.error.URLError, ValueError, KeyError, TimeoutError) as e:
+                print("box %s@%s failed: %s" % (g["away"], g["home"], e), flush=True)
+                continue
+            for p in box:
+                if p["name"] in alerted:
+                    continue
+                pts, fp = p["line"]["pts"], fantasy_points(p["line"])
+                if pts < args.alert_points and fp < args.alert_fp:
+                    continue
+                if find_owner(p["name"], p["team"], owned)[1]:
+                    continue
+                assess(p)
+                p["league"] = roster_data.get("league", "the league")
+                why = ("has %d pts" % pts if pts >= args.alert_points
+                       else "is at %.0f fantasy points" % fp)
+                alerted.add(p["name"])
+                fired += 1
+                try:
+                    send_alert(p, day, why, age)
+                except Exception as e:  # one bad push must not end the night
+                    print("alert for %s failed: %s" % (p["name"], e), file=sys.stderr)
+        print("%s  %d live, %d new alert(s), %d so far today" % (
+            datetime.now(timezone.utc).strftime("%H:%M:%SZ"), len(live), fired,
+            len(alerted)), flush=True)
+        if args.once:
+            return
+        time.sleep(args.interval)
+    print("Hit the %.1fh limit; the next scheduled run takes over." % args.max_hours)
+
+
 def load_values(path):
     try:
         with open(path, encoding="utf-8") as f:
@@ -305,6 +426,17 @@ def main():
     ap.add_argument("--top", type=int, default=10)
     ap.add_argument("--min-minutes", type=float, default=MIN_MINUTES)
     ap.add_argument("--json", metavar="PATH", help="also write results as JSON")
+    ap.add_argument("--watch", action="store_true",
+                    help="poll while games are live and push an alert per player")
+    ap.add_argument("--once", action="store_true", help="with --watch: one pass")
+    ap.add_argument("--alert-points", type=float,
+                    default=float(os.environ.get("WIRE_ALERT_POINTS") or 20))
+    ap.add_argument("--alert-fp", type=float,
+                    default=float(os.environ.get("WIRE_ALERT_FP") or 30))
+    ap.add_argument("--interval", type=int, default=60, help="seconds between polls")
+    ap.add_argument("--max-hours", type=float, default=5.5)
+    ap.add_argument("--idle-exit-minutes", type=float, default=45,
+                    help="quit instead of waiting when the next tip is further off")
     args = ap.parse_args()
 
     try:
@@ -313,6 +445,11 @@ def main():
         sys.exit("Roster cache unreadable (%s): %s\nRefresh it from the Yahoo "
                  "Trade Bot connection first; see .claude/skills/wire-watch/SKILL.md." % (args.rosters, e))
     age = roster_age_hours(roster_data)
+    if args.watch:
+        print("Watching %s: alert at %d pts or %d FP, %d rostered, cache %s old" % (
+            roster_data.get("league"), args.alert_points, args.alert_fp, len(owned),
+            "%.1fh" % age if age is not None else "unknown"), flush=True)
+        return watch(args, roster_data, owned, age)
     values = load_values(args.values)
 
     url = SCOREBOARD + ("?dates=" + args.date if args.date else "")

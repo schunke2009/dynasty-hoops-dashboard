@@ -1,0 +1,70 @@
+name: Wire watch
+
+# Polls live NBA box scores once a minute while games are on and alerts the
+# moment a player nobody in Hoops 16 Team Dynasty owns reaches 20 points (or 30
+# fantasy points). Alerts go out as a phone push (the same ALERT_WEBHOOK /
+# Pushover secrets the brownie monitor uses) and as a GitHub issue.
+#
+# One run stays alive for the whole slate, so alert speed does not depend on
+# GitHub's cron, which only has to start it once. The schedule fires twice an
+# hour anyway: a run that finds no game within 45 minutes exits in seconds,
+# and one that arrives while another is watching waits its turn and then
+# takes over, which is also how a slate longer than the job limit is covered.
+#
+# NOTE: GitHub only runs `schedule` triggers from the DEFAULT branch. Until
+# this file is on `main`, start it with the "Run workflow" button.
+#
+# Rosters come from tools/wire_rosters.json. That file is refreshed through the
+# Yahoo connection in a Claude session (/wire-watch), not here: a pickup made
+# after the last refresh still looks available.
+
+on:
+  schedule:
+    # Noon to 1am Eastern (17:00-06:00 UTC), off the :00/:30 pile-up.
+    - cron: '9 17-23,0-6 * * *'
+    - cron: '39 17-23,0-6 * * *'
+  workflow_dispatch:
+    inputs:
+      alert_points:
+        description: 'Points that trigger an alert'
+        required: false
+        default: '20'
+        type: string
+      alert_fp:
+        description: 'Fantasy points that trigger an alert'
+        required: false
+        default: '30'
+        type: string
+      once:
+        description: 'Single pass, then stop (use a low threshold to test the push)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: wire-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Watch the wire
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WIRE_ALERT_POINTS: ${{ inputs.alert_points || vars.WIRE_ALERT_POINTS || '20' }}
+          WIRE_ALERT_FP: ${{ inputs.alert_fp || vars.WIRE_ALERT_FP || '30' }}
+          ONCE: ${{ inputs.once == true && '--once' || '' }}
+          ALERT_WEBHOOK: ${{ secrets.ALERT_WEBHOOK }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+          PUSHOVER_PRIORITY: ${{ vars.PUSHOVER_PRIORITY }}
+        run: python3 -u tools/wire_watch.py --watch $ONCE

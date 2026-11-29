@@ -53,6 +53,15 @@ rest.
   Before recommending a claim, confirm with
   `mcp__Yahoo_Trade_Bot__search_players` that the name returns no owner.
 
+## Unattended alerts
+
+`.github/workflows/wire-watch.yml` runs `tools/wire_watch.py --watch` on
+GitHub: one poll a minute while games are live, one alert per player per night
+at 20 points or 30 fantasy points (repo variables `WIRE_ALERT_POINTS`,
+`WIRE_ALERT_FP`). It reads the committed roster cache, so after refreshing the
+cache, commit and get it onto the default branch or the alerts keep using the
+old one.
+
 ## Requirements
 
 The session's network must allow `site.api.espn.com`. Adding a player is done
