@@ -57,8 +57,9 @@ rest.
 
 `.github/workflows/wire-watch.yml` runs `tools/wire_watch.py --watch` on
 GitHub: one poll a minute while games are live, one alert per player per night
-at 20 points or 30 fantasy points (repo variables `WIRE_ALERT_POINTS`,
-`WIRE_ALERT_FP`). It reads the committed roster cache, so after refreshing the
+at 15 points, a 10-5-5 line, 28 minutes (or a pace for 32 after halftime) or
+28 fantasy points (repo variables `WIRE_ALERT_POINTS`, `WIRE_ALERT_LINE`,
+`WIRE_ALERT_MINUTES`, `WIRE_ALERT_FP`). It reads the committed roster cache, so after refreshing the
 cache, commit and get it onto the default branch or the alerts keep using the
 old one.
 

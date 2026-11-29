@@ -1,8 +1,10 @@
 name: Wire watch
 
 # Polls live NBA box scores once a minute while games are on and alerts the
-# moment a player nobody in Hoops 16 Team Dynasty owns reaches 20 points (or 30
-# fantasy points). Alerts go out as a phone push (the same ALERT_WEBHOOK /
+# moment a player nobody in Hoops 16 Team Dynasty owns reaches 15 points, a
+# 10-5-5 line, 28 minutes (or a pace for 32), or 28 fantasy points. Change any
+# of them with repo variables WIRE_ALERT_POINTS / _LINE / _MINUTES / _FP.
+# Alerts go out as a phone push (the same ALERT_WEBHOOK /
 # Pushover secrets the brownie monitor uses) and as a GitHub issue.
 #
 # One run stays alive for the whole slate, so alert speed does not depend on
@@ -28,12 +30,7 @@ on:
       alert_points:
         description: 'Points that trigger an alert'
         required: false
-        default: '20'
-        type: string
-      alert_fp:
-        description: 'Fantasy points that trigger an alert'
-        required: false
-        default: '30'
+        default: '15'
         type: string
       once:
         description: 'Single pass, then stop (use a low threshold to test the push)'
@@ -59,8 +56,10 @@ jobs:
       - name: Watch the wire
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          WIRE_ALERT_POINTS: ${{ inputs.alert_points || vars.WIRE_ALERT_POINTS || '20' }}
-          WIRE_ALERT_FP: ${{ inputs.alert_fp || vars.WIRE_ALERT_FP || '30' }}
+          WIRE_ALERT_POINTS: ${{ inputs.alert_points || vars.WIRE_ALERT_POINTS || '15' }}
+          WIRE_ALERT_LINE: ${{ vars.WIRE_ALERT_LINE || '10-5-5' }}
+          WIRE_ALERT_MINUTES: ${{ vars.WIRE_ALERT_MINUTES || '28' }}
+          WIRE_ALERT_FP: ${{ vars.WIRE_ALERT_FP || '28' }}
           ONCE: ${{ inputs.once == true && '--once' || '' }}
           ALERT_WEBHOOK: ${{ secrets.ALERT_WEBHOOK }}
           ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}

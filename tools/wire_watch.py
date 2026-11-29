@@ -18,8 +18,13 @@ Stdlib only. Typical use:
     python3 tools/wire_watch.py --watch         # poll all night, push alerts
 
 --watch is what the GitHub workflow runs: it polls every minute while games
-are live and fires one alert per player the moment an unrostered player
-reaches --alert-points (default 20) or --alert-fp fantasy points (default 30).
+are live and fires one alert per player per night the moment an unrostered
+player trips any of these (see alert_reasons):
+
+    15+ points                        --alert-points
+    an all-around 10-5-5 line or more --alert-line   (13-6-6 qualifies)
+    28+ minutes, or on pace for 32+   --alert-minutes
+    28+ fantasy points                --alert-fp     (catches stocks nights)
 """
 
 import argparse
@@ -293,6 +298,29 @@ def fmt_line(l):
 
 # -------------------------------------------------------------------- watch
 
+def alert_reasons(p, args):
+    """Every reason this line is worth a push, loudest first. Empty = quiet."""
+    l, g = p["line"], p["game"]
+    why = []
+    if l["pts"] >= args.alert_points:
+        why.append("%d pts" % l["pts"])
+    lp, lr, la = args.alert_line
+    if l["pts"] >= lp and l["reb"] >= lr and l["ast"] >= la:
+        why.append("%d-%d-%d line" % (l["pts"], l["reb"], l["ast"]))
+    if l["min"] >= args.alert_minutes:
+        why.append("%d min" % l["min"])
+    elif g["state"] == "in" and g["period"] >= 3:
+        # Don't wait for the 4th quarter to learn he is playing starter
+        # minutes; the pace bar sits above the real one to keep it honest.
+        frac = min(game_fraction(g["period"], g["clock"]), 1.0)
+        pace = l["min"] / frac if frac else 0
+        if pace >= args.alert_minutes + 4:
+            why.append("%d min, on pace for ~%d" % (l["min"], min(pace, 44)))
+    if not why and fantasy_points(l) >= args.alert_fp:
+        why.append("%.0f fantasy points" % fantasy_points(l))
+    return why
+
+
 def seen_today(day):
     """Alerts already filed for this slate, so a restarted run stays quiet."""
     token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
@@ -382,15 +410,14 @@ def watch(args, roster_data, owned, age):
             for p in box:
                 if p["name"] in alerted:
                     continue
-                pts, fp = p["line"]["pts"], fantasy_points(p["line"])
-                if pts < args.alert_points and fp < args.alert_fp:
+                reasons = alert_reasons(p, args)
+                if not reasons:
                     continue
                 if find_owner(p["name"], p["team"], owned)[1]:
                     continue
                 assess(p)
                 p["league"] = roster_data.get("league", "the league")
-                why = ("has %d pts" % pts if pts >= args.alert_points
-                       else "is at %.0f fantasy points" % fp)
+                why = ", ".join(reasons)
                 alerted.add(p["name"])
                 fired += 1
                 try:
@@ -430,9 +457,13 @@ def main():
                     help="poll while games are live and push an alert per player")
     ap.add_argument("--once", action="store_true", help="with --watch: one pass")
     ap.add_argument("--alert-points", type=float,
-                    default=float(os.environ.get("WIRE_ALERT_POINTS") or 20))
+                    default=float(os.environ.get("WIRE_ALERT_POINTS") or 15))
+    ap.add_argument("--alert-line", default=os.environ.get("WIRE_ALERT_LINE") or "10-5-5",
+                    help="PTS-REB-AST floor for an all-around line")
+    ap.add_argument("--alert-minutes", type=float,
+                    default=float(os.environ.get("WIRE_ALERT_MINUTES") or 28))
     ap.add_argument("--alert-fp", type=float,
-                    default=float(os.environ.get("WIRE_ALERT_FP") or 30))
+                    default=float(os.environ.get("WIRE_ALERT_FP") or 28))
     ap.add_argument("--interval", type=int, default=60, help="seconds between polls")
     ap.add_argument("--max-hours", type=float, default=5.5)
     ap.add_argument("--idle-exit-minutes", type=float, default=45,
@@ -445,9 +476,16 @@ def main():
         sys.exit("Roster cache unreadable (%s): %s\nRefresh it from the Yahoo "
                  "Trade Bot connection first; see .claude/skills/wire-watch/SKILL.md." % (args.rosters, e))
     age = roster_age_hours(roster_data)
+    try:
+        args.alert_line = tuple(float(x) for x in args.alert_line.split("-"))
+        assert len(args.alert_line) == 3
+    except (ValueError, AssertionError):
+        sys.exit("--alert-line must look like 10-5-5 (points-rebounds-assists)")
     if args.watch:
-        print("Watching %s: alert at %d pts or %d FP, %d rostered, cache %s old" % (
-            roster_data.get("league"), args.alert_points, args.alert_fp, len(owned),
+        print("Watching %s: alert at %d pts, a %d-%d-%d line, %d min or %d FP; "
+              "%d rostered, cache %s old" % (
+            roster_data.get("league"), args.alert_points, *args.alert_line,
+            args.alert_minutes, args.alert_fp, len(owned),
             "%.1fh" % age if age is not None else "unknown"), flush=True)
         return watch(args, roster_data, owned, age)
     values = load_values(args.values)
