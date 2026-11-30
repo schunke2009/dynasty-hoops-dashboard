@@ -358,7 +358,20 @@ def send_alert(p, day, why, age):
                 " · ".join(p["flags"]) or "none", link,
                 "%.0fh" % age if age is not None else "an unknown time"))
     print("ALERT: " + title + " | " + message, flush=True)
-    notify.push_alert(title, message, link)
+    hook = os.environ.get("ALERT_WEBHOOK") or ""
+    if "discord.com/api/webhooks" in hook.lower() or "discordapp.com/api/webhooks" in hook.lower():
+        # A webhook post only buzzes a phone if the channel notifies on every
+        # message; an explicit mention pings regardless.
+        who = (os.environ.get("WIRE_DISCORD_MENTION") or "").strip()
+        payload = {"content": "%s:basketball: **%s**\n%s\n<%s>" % (
+            "<@%s> " % who if who.isdigit() else "", title, message, link)}
+        if who.isdigit():
+            payload["allowed_mentions"] = {"users": [who]}
+        notify.post(hook, json.dumps(payload).encode("utf-8"),
+                    {"Content-Type": "application/json"}, "discord")
+        notify.push_pushover(title, message, link)
+    else:
+        notify.push_alert(title, message, link)
     notify.open_issue(title, body)
 
 

@@ -4,8 +4,9 @@ name: Wire watch
 # moment a player nobody in Hoops 16 Team Dynasty owns reaches 15 points, a
 # 10-5-5 line, 28 minutes (or a pace for 32), or 28 fantasy points. Change any
 # of them with repo variables WIRE_ALERT_POINTS / _LINE / _MINUTES / _FP.
-# Alerts go out as a phone push (the same ALERT_WEBHOOK /
-# Pushover secrets the brownie monitor uses) and as a GitHub issue.
+# Alerts go out to the WIRE_ALERT_WEBHOOK secret (a Discord webhook URL works;
+# falls back to the brownie monitor's ALERT_WEBHOOK / Pushover) and as a
+# GitHub issue.
 #
 # One run stays alive for the whole slate, so alert speed does not depend on
 # GitHub's cron, which only has to start it once. The schedule fires twice an
@@ -61,7 +62,11 @@ jobs:
           WIRE_ALERT_MINUTES: ${{ vars.WIRE_ALERT_MINUTES || '28' }}
           WIRE_ALERT_FP: ${{ vars.WIRE_ALERT_FP || '28' }}
           ONCE: ${{ inputs.once == true && '--once' || '' }}
-          ALERT_WEBHOOK: ${{ secrets.ALERT_WEBHOOK }}
+          # Its own webhook (e.g. a Discord channel), so basketball alerts do
+          # not have to share a channel with the brownie monitor. Falls back
+          # to the shared one. WIRE_DISCORD_MENTION is a Discord user ID to @.
+          ALERT_WEBHOOK: ${{ secrets.WIRE_ALERT_WEBHOOK || secrets.ALERT_WEBHOOK }}
+          WIRE_DISCORD_MENTION: ${{ vars.WIRE_DISCORD_MENTION }}
           ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
           PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
           PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
