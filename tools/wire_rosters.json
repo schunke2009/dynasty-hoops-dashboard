@@ -1,0 +1,2559 @@
+{
+ "league": "Hoops 16 Team Dynasty",
+ "league_id": "223886",
+ "as_of": "2026-11-29 18:00",
+ "fetched_at": "2026-11-29T23:04:27Z",
+ "teams": [
+  {
+   "team_id": "1",
+   "name": "kevin's Super Team",
+   "mine": true,
+   "players": [
+    {
+     "name": "Tyrese Maxey",
+     "nba": "PHI",
+     "positions": "PG",
+     "value": 5062.2
+    },
+    {
+     "name": "Tyrese Haliburton",
+     "nba": "IND",
+     "positions": "PG/SG",
+     "value": 4689.1,
+     "status": "O"
+    },
+    {
+     "name": "Jalen Johnson",
+     "nba": "ATL",
+     "positions": "SF/PF",
+     "value": 4590.5
+    },
+    {
+     "name": "Evan Mobley",
+     "nba": "CLE",
+     "positions": "PF/C",
+     "value": 4521.9,
+     "status": "O"
+    },
+    {
+     "name": "Kon Knueppel",
+     "nba": "CHA",
+     "positions": "SG/SF",
+     "value": 3519.9,
+     "status": "O"
+    },
+    {
+     "name": "LaMelo Ball",
+     "nba": "MIN",
+     "positions": "PG",
+     "value": 3039.5,
+     "status": "O"
+    },
+    {
+     "name": "Trey Murphy III",
+     "nba": "NOP",
+     "positions": "SG/SF",
+     "value": 2769.6
+    },
+    {
+     "name": "Jalen Williams",
+     "nba": "OKC",
+     "positions": "SF/PF",
+     "value": 2470.1,
+     "status": "O"
+    },
+    {
+     "name": "Bam Adebayo",
+     "nba": "MIA",
+     "positions": "PF/C",
+     "value": 2247.9
+    },
+    {
+     "name": "Ajay Mitchell",
+     "nba": "OKC",
+     "positions": "PG/SG",
+     "value": 1733.6
+    },
+    {
+     "name": "Kel'el Ware",
+     "nba": "MIL",
+     "positions": "C",
+     "value": 1547.7
+    },
+    {
+     "name": "Derik Queen",
+     "nba": "NOP",
+     "positions": "PF/C",
+     "value": 1394.1
+    },
+    {
+     "name": "Egor Dëmin",
+     "nba": "BKN",
+     "positions": "PG/SG",
+     "value": 312.9
+    },
+    {
+     "name": "Jared McCain",
+     "nba": "OKC",
+     "positions": "PG/SG",
+     "value": 99.7
+    },
+    {
+     "name": "Christian Anderson Jr.",
+     "nba": "CHA",
+     "positions": "PG",
+     "value": 96.9
+    },
+    {
+     "name": "Leonard Miller",
+     "nba": "CHI",
+     "positions": "SF/PF",
+     "value": 95.3
+    },
+    {
+     "name": "Pelle Larsson",
+     "nba": "MIA",
+     "positions": "SG/SF",
+     "value": 90.1
+    },
+    {
+     "name": "Naji Marshall",
+     "nba": "DAL",
+     "positions": "SG/SF/PF",
+     "value": 84.6
+    },
+    {
+     "name": "Will Riley",
+     "nba": "WAS",
+     "positions": "SF/PF",
+     "value": 83.6
+    },
+    {
+     "name": "Mitchell Robinson",
+     "nba": "BOS",
+     "positions": "C",
+     "value": 80.7,
+     "status": "O"
+    },
+    {
+     "name": "Ebuka Okorie",
+     "nba": "DET",
+     "positions": "PG",
+     "value": 78.9,
+     "status": "O"
+    },
+    {
+     "name": "Paul Reed",
+     "nba": "DET",
+     "positions": "PF/C",
+     "value": 76.5
+    },
+    {
+     "name": "Ousmane Dieng",
+     "nba": "MIL",
+     "positions": "SF/PF",
+     "value": 72.7
+    },
+    {
+     "name": "Yang Hansen",
+     "nba": "POR",
+     "positions": "C",
+     "value": 65.1,
+     "status": "O"
+    },
+    {
+     "name": "Goga Bitadze",
+     "nba": "ORL",
+     "positions": "C",
+     "value": 54.6
+    }
+   ]
+  },
+  {
+   "team_id": "2",
+   "name": "Team Hufflepuff",
+   "mine": false,
+   "players": [
+    {
+     "name": "Deni Avdija",
+     "nba": "POR",
+     "positions": "SG/SF/PF",
+     "value": 3255.1
+    },
+    {
+     "name": "Jaren Jackson Jr.",
+     "nba": "UTA",
+     "positions": "PF/C",
+     "value": 3245.8,
+     "status": "O"
+    },
+    {
+     "name": "Darius Garland",
+     "nba": "LAC",
+     "positions": "PG",
+     "value": 2856.1
+    },
+    {
+     "name": "Alex Sarr",
+     "nba": "WAS",
+     "positions": "C",
+     "value": 2646.5
+    },
+    {
+     "name": "OG Anunoby",
+     "nba": "NYK",
+     "positions": "SF/PF",
+     "value": 1679.6
+    },
+    {
+     "name": "Jaden McDaniels",
+     "nba": "MIN",
+     "positions": "SF",
+     "value": 1428.1
+    },
+    {
+     "name": "Ty Jerome",
+     "nba": "MEM",
+     "positions": "PG/SG",
+     "value": 1421.3
+    },
+    {
+     "name": "Mikal Bridges",
+     "nba": "NYK",
+     "positions": "SF/PF",
+     "value": 810.4
+    },
+    {
+     "name": "Jaylen Wells",
+     "nba": "MEM",
+     "positions": "SG/SF",
+     "value": 191.9
+    },
+    {
+     "name": "Bilal Coulibaly",
+     "nba": "WAS",
+     "positions": "SG/SF",
+     "value": 127.9
+    },
+    {
+     "name": "Yves Missi",
+     "nba": "NOP",
+     "positions": "C",
+     "value": 93.9
+    },
+    {
+     "name": "Herbert Jones",
+     "nba": "NOP",
+     "positions": "SG/SF",
+     "value": 92.1
+    },
+    {
+     "name": "Aaron Wiggins",
+     "nba": "ATL",
+     "positions": "SG/SF",
+     "value": 88.1
+    },
+    {
+     "name": "Svi Mykhailiuk",
+     "nba": "UTA",
+     "positions": "SG/SF",
+     "value": 87.6,
+     "status": "O"
+    },
+    {
+     "name": "Charles Bassey",
+     "nba": "GSW",
+     "positions": "C",
+     "value": 86.8
+    },
+    {
+     "name": "Jordan Poole",
+     "nba": "NOP",
+     "positions": "PG/SG",
+     "value": 68.5
+    },
+    {
+     "name": "Richie Saunders",
+     "nba": "MEM",
+     "positions": "SG",
+     "value": 59.8,
+     "status": "O"
+    },
+    {
+     "name": "Ryan Dunn",
+     "nba": "PHX",
+     "positions": "SF/PF",
+     "value": 59.0
+    },
+    {
+     "name": "Justin Champagnie",
+     "nba": "WAS",
+     "positions": "SF/PF",
+     "value": 57.8,
+     "status": "O"
+    },
+    {
+     "name": "Luguentz Dort",
+     "nba": "ATL",
+     "positions": "SG/SF",
+     "value": 52.0
+    },
+    {
+     "name": "Brandon Williams",
+     "nba": "GSW",
+     "positions": "PG",
+     "value": 50.6
+    },
+    {
+     "name": "Patrick Williams",
+     "nba": "CHI",
+     "positions": "SF/PF",
+     "value": 21.8
+    },
+    {
+     "name": "Luka Garza",
+     "nba": "BOS",
+     "positions": "C",
+     "value": 12.1
+    }
+   ]
+  },
+  {
+   "team_id": "3",
+   "name": "ennio's Matchless Team",
+   "mine": false,
+   "players": [
+    {
+     "name": "Donovan Mitchell",
+     "nba": "CLE",
+     "positions": "PG/SG",
+     "value": 4292.8
+    },
+    {
+     "name": "Caleb Wilson",
+     "nba": "CHI",
+     "positions": "PF",
+     "value": 4003.2,
+     "status": "O"
+    },
+    {
+     "name": "Devin Booker",
+     "nba": "PHX",
+     "positions": "PG/SG",
+     "value": 3544.2
+    },
+    {
+     "name": "Josh Giddey",
+     "nba": "CHI",
+     "positions": "PG/SG",
+     "value": 3111.3,
+     "status": "Q"
+    },
+    {
+     "name": "Walker Kessler",
+     "nba": "LAL",
+     "positions": "C",
+     "value": 2995.7
+    },
+    {
+     "name": "Lauri Markkanen",
+     "nba": "UTA",
+     "positions": "SF/PF",
+     "value": 2451.5,
+     "status": "O"
+    },
+    {
+     "name": "Jabari Smith Jr.",
+     "nba": "HOU",
+     "positions": "PF/C",
+     "value": 1181.3
+    },
+    {
+     "name": "Ausar Thompson",
+     "nba": "DET",
+     "positions": "SG/SF/PF",
+     "value": 1072.6
+    },
+    {
+     "name": "Jalen Green",
+     "nba": "PHX",
+     "positions": "SG/SF",
+     "value": 240.8
+    },
+    {
+     "name": "Tre Johnson",
+     "nba": "WAS",
+     "positions": "PG/SG/SF",
+     "value": 144.1
+    },
+    {
+     "name": "Dailyn Swain",
+     "nba": "CHI",
+     "positions": "SF",
+     "value": 97.4
+    },
+    {
+     "name": "Obi Toppin",
+     "nba": "IND",
+     "positions": "SF/PF",
+     "value": 85.8
+    },
+    {
+     "name": "Saddiq Bey",
+     "nba": "NOP",
+     "positions": "SF/PF",
+     "value": 81.9
+    },
+    {
+     "name": "Collin Sexton",
+     "nba": "LAL",
+     "positions": "PG/SG",
+     "value": 81.7
+    },
+    {
+     "name": "Noah Clowney",
+     "nba": "BKN",
+     "positions": "PF/C",
+     "value": 80.5
+    },
+    {
+     "name": "Jalen Smith",
+     "nba": "CHI",
+     "positions": "PF/C",
+     "value": 78.4
+    },
+    {
+     "name": "Tidjane Salaün",
+     "nba": "CHA",
+     "positions": "PF/C",
+     "value": 77.8
+    },
+    {
+     "name": "Noah Penda",
+     "nba": "ORL",
+     "positions": "SF/PF",
+     "value": 57.6,
+     "status": "O"
+    },
+    {
+     "name": "Nolan Traore",
+     "nba": "BKN",
+     "positions": "PG",
+     "value": 57.5,
+     "status": "O"
+    },
+    {
+     "name": "Tarris Reed Jr.",
+     "nba": "SAS",
+     "positions": "C",
+     "value": 57.2
+    },
+    {
+     "name": "Moses Moody",
+     "nba": "GSW",
+     "positions": "SG/SF/PF",
+     "value": 50.9,
+     "status": "O"
+    },
+    {
+     "name": "Julian Strawther",
+     "nba": "DEN",
+     "positions": "SG/SF",
+     "value": 46.6
+    },
+    {
+     "name": "Marvin Bagley III",
+     "nba": "DEN",
+     "positions": "PF/C",
+     "value": 43.1
+    }
+   ]
+  },
+  {
+   "team_id": "4",
+   "name": "Tatumt0ts",
+   "mine": false,
+   "players": [
+    {
+     "name": "Luka Dončić",
+     "nba": "LAL",
+     "positions": "PG/SG",
+     "value": 8697.7
+    },
+    {
+     "name": "Anthony Edwards",
+     "nba": "MIN",
+     "positions": "PG/SG",
+     "value": 5181.7,
+     "status": "O"
+    },
+    {
+     "name": "Jayson Tatum",
+     "nba": "BOS",
+     "positions": "SF/PF",
+     "value": 4904.3
+    },
+    {
+     "name": "Scottie Barnes",
+     "nba": "TOR",
+     "positions": "SF/PF/C",
+     "value": 4863.1
+    },
+    {
+     "name": "Jalen Duren",
+     "nba": "DET",
+     "positions": "C",
+     "value": 3292.1,
+     "status": "O"
+    },
+    {
+     "name": "Donovan Clingan",
+     "nba": "POR",
+     "positions": "C",
+     "value": 2702.7
+    },
+    {
+     "name": "Ivica Zubac",
+     "nba": "IND",
+     "positions": "C",
+     "value": 2080.2
+    },
+    {
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "positions": "SG",
+     "value": 2033.8
+    },
+    {
+     "name": "Desmond Bane",
+     "nba": "ORL",
+     "positions": "SG/SF",
+     "value": 2009.4
+    },
+    {
+     "name": "Kingston Flemings",
+     "nba": "ATL",
+     "positions": "PG",
+     "value": 1461.5
+    },
+    {
+     "name": "Anthony Black",
+     "nba": "ORL",
+     "positions": "PG/SG/SF",
+     "value": 1320.6
+    },
+    {
+     "name": "Brandin Podziemski",
+     "nba": "GSW",
+     "positions": "PG/SG",
+     "value": 1137.8
+    },
+    {
+     "name": "Chris Cenac Jr.",
+     "nba": "BOS",
+     "positions": "PF",
+     "value": 954.2
+    },
+    {
+     "name": "Day'Ron Sharpe",
+     "nba": "BKN",
+     "positions": "C",
+     "value": 658.6
+    },
+    {
+     "name": "Joan Beringer",
+     "nba": "MIN",
+     "positions": "PF/C",
+     "value": 97.0
+    },
+    {
+     "name": "P.J. Washington",
+     "nba": "DAL",
+     "positions": "PF/C",
+     "value": 92.8
+    },
+    {
+     "name": "Craig Porter Jr.",
+     "nba": "CLE",
+     "positions": "PG/SG",
+     "value": 86.3
+    },
+    {
+     "name": "Miles McBride",
+     "nba": "NYK",
+     "positions": "PG/SG",
+     "value": 62.5
+    },
+    {
+     "name": "GG Jackson",
+     "nba": "MEM",
+     "positions": "SF/PF/C",
+     "value": 62.3,
+     "status": "O"
+    },
+    {
+     "name": "Josh Minott",
+     "nba": "BKN",
+     "positions": "SF/PF",
+     "value": 57.9
+    },
+    {
+     "name": "Jordan Walsh",
+     "nba": "BOS",
+     "positions": "SF/PF",
+     "value": 52.2
+    },
+    {
+     "name": "Moussa Cisse",
+     "nba": "DAL",
+     "positions": "C",
+     "value": 50.1,
+     "status": "NA"
+    },
+    {
+     "name": "Kris Murray",
+     "nba": "MEM",
+     "positions": "SG/SF",
+     "value": 15.5
+    },
+    {
+     "name": "Kenrich Williams",
+     "nba": "OKC",
+     "positions": "PF/C",
+     "value": null
+    },
+    {
+     "name": "Jaylen Clark",
+     "nba": "MIN",
+     "positions": "SG/SF",
+     "value": null,
+     "status": "O"
+    }
+   ]
+  },
+  {
+   "team_id": "5",
+   "name": "Sosa",
+   "mine": false,
+   "players": [
+    {
+     "name": "Austin Reaves",
+     "nba": "LAL",
+     "positions": "PG/SG/SF",
+     "value": 3684.3
+    },
+    {
+     "name": "Keyonte George",
+     "nba": "UTA",
+     "positions": "PG/SG",
+     "value": 2689.0
+    },
+    {
+     "name": "Mikel Brown Jr.",
+     "nba": "BKN",
+     "positions": "PG",
+     "value": 2210.9
+    },
+    {
+     "name": "Michael Porter Jr.",
+     "nba": "BKN",
+     "positions": "SF/PF",
+     "value": 1691.7
+    },
+    {
+     "name": "Ja Morant",
+     "nba": "POR",
+     "positions": "PG",
+     "value": 1374.3
+    },
+    {
+     "name": "Kyrie Irving",
+     "nba": "DAL",
+     "positions": "PG/SG",
+     "value": 1261.3,
+     "status": "P"
+    },
+    {
+     "name": "Jaime Jaquez Jr.",
+     "nba": "MIL",
+     "positions": "SG/SF/PF",
+     "value": 1142.5
+    },
+    {
+     "name": "Wendell Carter Jr.",
+     "nba": "ORL",
+     "positions": "C",
+     "value": 851.9
+    },
+    {
+     "name": "Payton Pritchard",
+     "nba": "BOS",
+     "positions": "PG",
+     "value": 511.9
+    },
+    {
+     "name": "Hannes Steinbach",
+     "nba": "CHA",
+     "positions": "PF",
+     "value": 150.5
+    },
+    {
+     "name": "Andrew Nembhard",
+     "nba": "IND",
+     "positions": "PG/SG",
+     "value": 98.6
+    },
+    {
+     "name": "Santi Aldama",
+     "nba": "DAL",
+     "positions": "PF",
+     "value": 98.2
+    },
+    {
+     "name": "Jaylon Tyson",
+     "nba": "CLE",
+     "positions": "SG/SF/PF",
+     "value": 91.6
+    },
+    {
+     "name": "Ja'Kobe Walter",
+     "nba": "TOR",
+     "positions": "PG/SG",
+     "value": 80.1
+    },
+    {
+     "name": "Cam Whitmore",
+     "nba": "DEN",
+     "positions": "SF/PF",
+     "value": 75.6
+    },
+    {
+     "name": "De'Andre Hunter",
+     "nba": "SAC",
+     "positions": "SF/PF",
+     "value": 75.0
+    },
+    {
+     "name": "Sandro Mamukelashvili",
+     "nba": "LAL",
+     "positions": "PF/C",
+     "value": 71.2
+    },
+    {
+     "name": "Keldon Johnson",
+     "nba": "SAS",
+     "positions": "SF/PF",
+     "value": 63.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "nba": "SAS",
+     "positions": "SF/PF",
+     "value": 60.6
+    },
+    {
+     "name": "Rob Dillingham",
+     "nba": "CHA",
+     "positions": "PG/SG",
+     "value": 49.1,
+     "status": "NA"
+    },
+    {
+     "name": "Zach Collins",
+     "nba": "CHI",
+     "positions": "C",
+     "value": 46.1
+    },
+    {
+     "name": "Jase Richardson",
+     "nba": "ORL",
+     "positions": "PG/SG",
+     "value": 36.4
+    },
+    {
+     "name": "Cam Thomas",
+     "nba": "MIL",
+     "positions": "PG/SG",
+     "value": 33.2,
+     "status": "NA"
+    },
+    {
+     "name": "Meleek Thomas",
+     "nba": "CLE",
+     "positions": "SG",
+     "value": null
+    },
+    {
+     "name": "Larry Nance Jr.",
+     "nba": "IND",
+     "positions": "PF/C",
+     "value": null
+    }
+   ]
+  },
+  {
+   "team_id": "6",
+   "name": "The Slendermen",
+   "mine": false,
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "nba": "SAS",
+     "positions": "C",
+     "value": 10000.0
+    },
+    {
+     "name": "Shai Gilgeous-Alexander",
+     "nba": "OKC",
+     "positions": "PG",
+     "value": 7333.6
+    },
+    {
+     "name": "Chet Holmgren",
+     "nba": "OKC",
+     "positions": "PF/C",
+     "value": 4390.0,
+     "status": "O"
+    },
+    {
+     "name": "VJ Edgecombe",
+     "nba": "PHI",
+     "positions": "PG/SG",
+     "value": 2502.8
+    },
+    {
+     "name": "De'Aaron Fox",
+     "nba": "SAS",
+     "positions": "PG",
+     "value": 2286.0
+    },
+    {
+     "name": "Jaylen Brown",
+     "nba": "PHI",
+     "positions": "SG/SF/PF",
+     "value": 2174.3,
+     "status": "Q"
+    },
+    {
+     "name": "James Harden",
+     "nba": "CLE",
+     "positions": "PG/SG",
+     "value": 1746.1
+    },
+    {
+     "name": "Julius Randle",
+     "nba": "BKN",
+     "positions": "PF",
+     "value": 1169.5
+    },
+    {
+     "name": "LeBron James",
+     "nba": "PHI",
+     "positions": "SF/PF",
+     "value": 210.1,
+     "status": "Q"
+    },
+    {
+     "name": "Jimmy Butler III",
+     "nba": "GSW",
+     "positions": "SF/PF",
+     "value": 93.8,
+     "status": "O"
+    },
+    {
+     "name": "Koa Peat",
+     "nba": "PHX",
+     "positions": "PF",
+     "value": 88.6
+    },
+    {
+     "name": "Robert Williams III",
+     "nba": "POR",
+     "positions": "C",
+     "value": 88.2,
+     "status": "O"
+    },
+    {
+     "name": "Jonathan Kuminga",
+     "nba": "MIN",
+     "positions": "SF/PF",
+     "value": 87.9
+    },
+    {
+     "name": "Kyle Filipowski",
+     "nba": "UTA",
+     "positions": "PF/C",
+     "value": 86.0
+    },
+    {
+     "name": "Donte DiVincenzo",
+     "nba": "MIN",
+     "positions": "SG/SF",
+     "value": 80.0,
+     "status": "O"
+    },
+    {
+     "name": "Kevin Huerter",
+     "nba": "DET",
+     "positions": "SG/SF",
+     "value": 67.5
+    },
+    {
+     "name": "Jericho Sims",
+     "nba": "MIL",
+     "positions": "PF/C",
+     "value": 66.4
+    },
+    {
+     "name": "Sion James",
+     "nba": "CHA",
+     "positions": "SG/SF",
+     "value": 50.4
+    },
+    {
+     "name": "Bones Hyland",
+     "nba": "MIN",
+     "positions": "PG/SG",
+     "value": 48.8
+    },
+    {
+     "name": "Adem Bona",
+     "nba": "PHI",
+     "positions": "C",
+     "value": 48.7
+    },
+    {
+     "name": "Khris Middleton",
+     "nba": "WAS",
+     "positions": "SF/PF",
+     "value": 42.9
+    },
+    {
+     "name": "Dorian Finney-Smith",
+     "nba": "ATL",
+     "positions": "SF/PF",
+     "value": 40.3
+    },
+    {
+     "name": "Jordan Hawkins",
+     "nba": "CHI",
+     "positions": "SG/SF",
+     "value": 17.0
+    },
+    {
+     "name": "Trayce Jackson-Davis",
+     "nba": "TOR",
+     "positions": "C",
+     "value": 9.5
+    },
+    {
+     "name": "Olivier-Maxence Prosper",
+     "nba": "MEM",
+     "positions": "SF/PF/C",
+     "value": 7.1
+    }
+   ]
+  },
+  {
+   "team_id": "7",
+   "name": "Run The Numbers",
+   "mine": false,
+   "players": [
+    {
+     "name": "Jeremiah Fears",
+     "nba": "NOP",
+     "positions": "PG/SG",
+     "value": 1176.8
+    },
+    {
+     "name": "Nic Claxton",
+     "nba": "CHI",
+     "positions": "C",
+     "value": 897.2
+    },
+    {
+     "name": "Dereck Lively II",
+     "nba": "DAL",
+     "positions": "C",
+     "value": 118.8,
+     "status": "O"
+    },
+    {
+     "name": "Jarace Walker",
+     "nba": "IND",
+     "positions": "SF/PF",
+     "value": 86.5
+    },
+    {
+     "name": "Malik Monk",
+     "nba": "SAC",
+     "positions": "PG/SG",
+     "value": 86.2
+    },
+    {
+     "name": "Gui Santos",
+     "nba": "GSW",
+     "positions": "SF/PF",
+     "value": 85.9,
+     "status": "Q"
+    },
+    {
+     "name": "Sidy Cissoko",
+     "nba": "POR",
+     "positions": "SF/PF",
+     "value": 84.1
+    },
+    {
+     "name": "Max Christie",
+     "nba": "DAL",
+     "positions": "SG/SF",
+     "value": 83.5
+    },
+    {
+     "name": "Max Strus",
+     "nba": "LAC",
+     "positions": "SF/PF",
+     "value": 77.3
+    },
+    {
+     "name": "LJ Cryer",
+     "nba": "GSW",
+     "positions": "PG",
+     "value": 74.3
+    },
+    {
+     "name": "Dylan Cardwell",
+     "nba": "SAC",
+     "positions": "PF/C",
+     "value": 72.2
+    },
+    {
+     "name": "Danny Wolf",
+     "nba": "BKN",
+     "positions": "PF/C",
+     "value": 70.4
+    },
+    {
+     "name": "Isaiah Jackson",
+     "nba": "LAC",
+     "positions": "C",
+     "value": 69.0
+    },
+    {
+     "name": "Brice Sensabaugh",
+     "nba": "UTA",
+     "positions": "SG/SF/PF",
+     "value": 67.8
+    },
+    {
+     "name": "Jaxson Hayes",
+     "nba": "UTA",
+     "positions": "C",
+     "value": 67.8
+    },
+    {
+     "name": "Sam Merrill",
+     "nba": "CLE",
+     "positions": "SG/SF",
+     "value": 56.5
+    },
+    {
+     "name": "Kobe Sanders",
+     "nba": "LAC",
+     "positions": "SG/SF",
+     "value": 55.2
+    },
+    {
+     "name": "Gradey Dick",
+     "nba": "LAC",
+     "positions": "SG/SF",
+     "value": 54.3
+    },
+    {
+     "name": "James Wiseman",
+     "nba": "NYK",
+     "positions": "C",
+     "value": 53.1
+    },
+    {
+     "name": "Dominick Barlow",
+     "nba": "PHI",
+     "positions": "PF/C",
+     "value": 21.7,
+     "status": "Q"
+    },
+    {
+     "name": "Jaden Bradley",
+     "nba": "TOR",
+     "positions": "PG",
+     "value": null
+    },
+    {
+     "name": "Leaky Black",
+     "nba": "SAC",
+     "positions": "SF/PF",
+     "value": null
+    },
+    {
+     "name": "Jamison Battle",
+     "nba": "TOR",
+     "positions": "SF/PF",
+     "value": null
+    },
+    {
+     "name": "Braden Smith",
+     "nba": "IND",
+     "positions": "PG",
+     "value": null
+    },
+    {
+     "name": "Jalen Slawson",
+     "nba": "IND",
+     "positions": "SF/PF",
+     "value": null
+    }
+   ]
+  },
+  {
+   "team_id": "8",
+   "name": "Rainin’ J’s",
+   "mine": false,
+   "players": [
+    {
+     "name": "Cade Cunningham",
+     "nba": "DET",
+     "positions": "PG/SG",
+     "value": 5328.6,
+     "status": "O"
+    },
+    {
+     "name": "Alperen Şengün",
+     "nba": "HOU",
+     "positions": "PF/C",
+     "value": 4819.4
+    },
+    {
+     "name": "Amen Thompson",
+     "nba": "HOU",
+     "positions": "PG/SG",
+     "value": 3771.6
+    },
+    {
+     "name": "Darryn Peterson",
+     "nba": "UTA",
+     "positions": "PG/SG",
+     "value": 3615.8
+    },
+    {
+     "name": "Brandon Miller",
+     "nba": "CHA",
+     "positions": "SF/PF",
+     "value": 2957.9
+    },
+    {
+     "name": "Paolo Banchero",
+     "nba": "ORL",
+     "positions": "PF",
+     "value": 2800.2,
+     "status": "O"
+    },
+    {
+     "name": "Tyler Herro",
+     "nba": "MIL",
+     "positions": "PG/SG",
+     "value": 2439.0
+    },
+    {
+     "name": "Onyeka Okongwu",
+     "nba": "ATL",
+     "positions": "C",
+     "value": 2106.2
+    },
+    {
+     "name": "Jalen Suggs",
+     "nba": "ORL",
+     "positions": "PG/SG",
+     "value": 1211.5
+    },
+    {
+     "name": "Keegan Murray",
+     "nba": "SAC",
+     "positions": "SF/PF",
+     "value": 1021.1
+    },
+    {
+     "name": "Peyton Watson",
+     "nba": "CLE",
+     "positions": "SF/PF",
+     "value": 644.8
+    },
+    {
+     "name": "Devin Vassell",
+     "nba": "SAS",
+     "positions": "SG/SF",
+     "value": 442.4
+    },
+    {
+     "name": "Khaman Maluach",
+     "nba": "PHX",
+     "positions": "C",
+     "value": 228.2
+    },
+    {
+     "name": "Tari Eason",
+     "nba": "HOU",
+     "positions": "SG/SF/PF",
+     "value": 94.3
+    },
+    {
+     "name": "Cameron Johnson",
+     "nba": "DEN",
+     "positions": "SF/PF",
+     "value": 93.4
+    },
+    {
+     "name": "Sergio De Larrea",
+     "nba": "DAL",
+     "positions": "PG",
+     "value": 87.9,
+     "status": "O"
+    },
+    {
+     "name": "Cameron Carr",
+     "nba": "LAL",
+     "positions": "SG",
+     "value": 85.6
+    },
+    {
+     "name": "Bub Carrington",
+     "nba": "WAS",
+     "positions": "PG/SG",
+     "value": 84.3
+    },
+    {
+     "name": "Quenton Jackson",
+     "nba": "IND",
+     "positions": "PG/SG",
+     "value": 80.9,
+     "status": "Q"
+    },
+    {
+     "name": "Quentin Grimes",
+     "nba": "LAL",
+     "positions": "SG/SF",
+     "value": 72.3
+    },
+    {
+     "name": "De'Anthony Melton",
+     "nba": "GSW",
+     "positions": "PG/SG",
+     "value": 65.5
+    },
+    {
+     "name": "Derrick Jones Jr.",
+     "nba": "LAC",
+     "positions": "SF/PF",
+     "value": 63.3
+    },
+    {
+     "name": "Jake LaRavia",
+     "nba": "LAL",
+     "positions": "SF/PF",
+     "value": 57.4
+    },
+    {
+     "name": "Andre Drummond",
+     "nba": "NYK",
+     "positions": "C",
+     "value": 47.7,
+     "status": "O"
+    },
+    {
+     "name": "Will Richard",
+     "nba": "GSW",
+     "positions": "SG/SF",
+     "value": 20.6
+    }
+   ]
+  },
+  {
+   "team_id": "9",
+   "name": "A Zip on Acuff",
+   "mine": false,
+   "players": [
+    {
+     "name": "Darius Acuff Jr.",
+     "nba": "SAC",
+     "positions": "PG",
+     "value": 2547.8
+    },
+    {
+     "name": "Domantas Sabonis",
+     "nba": "SAC",
+     "positions": "PF/C",
+     "value": 2199.0
+    },
+    {
+     "name": "Stephen Curry",
+     "nba": "GSW",
+     "positions": "PG",
+     "value": 1984.5,
+     "status": "O"
+    },
+    {
+     "name": "Paul George",
+     "nba": "BOS",
+     "positions": "SF/PF",
+     "value": 1067.1
+    },
+    {
+     "name": "Isaiah Hartenstein",
+     "nba": "OKC",
+     "positions": "C",
+     "value": 750.1
+    },
+    {
+     "name": "Josh Hart",
+     "nba": "NYK",
+     "positions": "SG/SF",
+     "value": 253.5,
+     "status": "O"
+    },
+    {
+     "name": "Daniel Gafford",
+     "nba": "DAL",
+     "positions": "C",
+     "value": 88.4
+    },
+    {
+     "name": "Grayson Allen",
+     "nba": "CHA",
+     "positions": "SG/SF",
+     "value": 87.2
+    },
+    {
+     "name": "Kasparas Jakučionis",
+     "nba": "MIL",
+     "positions": "PG/SG",
+     "value": 86.4
+    },
+    {
+     "name": "Oso Ighodaro",
+     "nba": "PHX",
+     "positions": "C",
+     "value": 85.5
+    },
+    {
+     "name": "Jerami Grant",
+     "nba": "MEM",
+     "positions": "SF/PF",
+     "value": 76.3,
+     "status": "O"
+    },
+    {
+     "name": "Ryan Conwell",
+     "nba": "MIA",
+     "positions": "SG",
+     "value": 71.4
+    },
+    {
+     "name": "Keon Ellis",
+     "nba": "BKN",
+     "positions": "SG/SF",
+     "value": 69.7
+    },
+    {
+     "name": "Isaiah Joe",
+     "nba": "DET",
+     "positions": "SG/SF",
+     "value": 66.8
+    },
+    {
+     "name": "Trevon Brazile",
+     "nba": "DEN",
+     "positions": "PF",
+     "value": 61.8
+    },
+    {
+     "name": "Kyle Kuzma",
+     "nba": "MIL",
+     "positions": "SF/PF",
+     "value": 51.8
+    },
+    {
+     "name": "Marcus Smart",
+     "nba": "HOU",
+     "positions": "PG/SG",
+     "value": 46.5
+    },
+    {
+     "name": "Moritz Wagner",
+     "nba": "BKN",
+     "positions": "C",
+     "value": 43.3,
+     "status": "O"
+    },
+    {
+     "name": "Kentavious Caldwell-Pope",
+     "nba": "PHI",
+     "positions": "SG/SF",
+     "value": 36.1
+    },
+    {
+     "name": "Bogdan Bogdanović",
+     "nba": "HOU",
+     "positions": "PG/SG/SF",
+     "value": 34.8
+    },
+    {
+     "name": "Landry Shamet",
+     "nba": "NYK",
+     "positions": "SG/SF",
+     "value": 33.0
+    },
+    {
+     "name": "AJ Green",
+     "nba": "MIL",
+     "positions": "PG/SG/SF",
+     "value": 30.9
+    },
+    {
+     "name": "Caleb Martin",
+     "nba": "DAL",
+     "positions": "SF/PF",
+     "value": 30.1,
+     "status": "D"
+    },
+    {
+     "name": "Buddy Hield",
+     "nba": "CHI",
+     "positions": "SG/SF",
+     "value": 20.7
+    },
+    {
+     "name": "Bryce Hopkins",
+     "nba": "DEN",
+     "positions": "SF",
+     "value": null
+    }
+   ]
+  },
+  {
+   "team_id": "10",
+   "name": "Philly Boyz",
+   "mine": false,
+   "players": [
+    {
+     "name": "Yaxel Lendeborg",
+     "nba": "GSW",
+     "positions": "SF/PF",
+     "value": 1936.6
+    },
+    {
+     "name": "Cedric Coward",
+     "nba": "MEM",
+     "positions": "SG/SF",
+     "value": 962.7
+    },
+    {
+     "name": "Christian Braun",
+     "nba": "DEN",
+     "positions": "SG/SF/PF",
+     "value": 478.2
+    },
+    {
+     "name": "Bennett Stirtz",
+     "nba": "OKC",
+     "positions": "PG",
+     "value": 96.2
+    },
+    {
+     "name": "Andrew Wiggins",
+     "nba": "MIA",
+     "positions": "SG/SF/PF",
+     "value": 93.2
+    },
+    {
+     "name": "Bennedict Mathurin",
+     "nba": "NOP",
+     "positions": "SG/SF",
+     "value": 88.8,
+     "status": "O"
+    },
+    {
+     "name": "Labaron Philon Jr.",
+     "nba": "PHI",
+     "positions": "PG",
+     "value": 87.0
+    },
+    {
+     "name": "Terrence Shannon Jr.",
+     "nba": "MIN",
+     "positions": "SG/SF",
+     "value": 86.6
+    },
+    {
+     "name": "Karlo Matković",
+     "nba": "NOP",
+     "positions": "PF/C",
+     "value": 81.2
+    },
+    {
+     "name": "Rocco Zikarsky",
+     "nba": "MIN",
+     "positions": "C",
+     "value": 78.3,
+     "status": "Q"
+    },
+    {
+     "name": "Cam Spencer",
+     "nba": "MEM",
+     "positions": "PG/SG",
+     "value": 77.5
+    },
+    {
+     "name": "Jamal Shead",
+     "nba": "TOR",
+     "positions": "PG",
+     "value": 68.2
+    },
+    {
+     "name": "Justin Edwards",
+     "nba": "PHI",
+     "positions": "SF/PF",
+     "value": 67.5
+    },
+    {
+     "name": "Bobby Portis Jr.",
+     "nba": "MIA",
+     "positions": "PF/C",
+     "value": 53.7
+    },
+    {
+     "name": "Royce O'Neale",
+     "nba": "CHA",
+     "positions": "SF/PF",
+     "value": 44.5
+    },
+    {
+     "name": "Dean Wade",
+     "nba": "PHI",
+     "positions": "SF/PF",
+     "value": 37.9,
+     "status": "Q"
+    },
+    {
+     "name": "Clint Capela",
+     "nba": "HOU",
+     "positions": "C",
+     "value": 37.5
+    },
+    {
+     "name": "Isaac Okoro",
+     "nba": "CHI",
+     "positions": "SG/SF",
+     "value": 32.1
+    },
+    {
+     "name": "Tyler Kolek",
+     "nba": "NYK",
+     "positions": "PG/SG",
+     "value": 29.8
+    },
+    {
+     "name": "Tim Hardaway Jr.",
+     "nba": "MIA",
+     "positions": "SG/SF",
+     "value": 13.3
+    },
+    {
+     "name": "Tobi Lawal",
+     "nba": "DAL",
+     "positions": "PF",
+     "value": null,
+     "status": "O"
+    }
+   ]
+  },
+  {
+   "team_id": "11",
+   "name": "JB Smoove",
+   "mine": false,
+   "players": [
+    {
+     "name": "Cameron Boozer",
+     "nba": "MEM",
+     "positions": "PF/C",
+     "value": 5021.2,
+     "status": "O"
+    },
+    {
+     "name": "Dylan Harper",
+     "nba": "SAS",
+     "positions": "PG/SG/SF",
+     "value": 4131.2
+    },
+    {
+     "name": "Franz Wagner",
+     "nba": "ORL",
+     "positions": "SF/PF",
+     "value": 3374.8
+    },
+    {
+     "name": "Jalen Brunson",
+     "nba": "NYK",
+     "positions": "PG",
+     "value": 3136.4
+    },
+    {
+     "name": "Stephon Castle",
+     "nba": "SAS",
+     "positions": "PG/SG",
+     "value": 2992.2
+    },
+    {
+     "name": "Dyson Daniels",
+     "nba": "ATL",
+     "positions": "SG/SF",
+     "value": 1888.3
+    },
+    {
+     "name": "Collin Murray-Boyles",
+     "nba": "TOR",
+     "positions": "PF/C",
+     "value": 1411.7
+    },
+    {
+     "name": "Aday Mara",
+     "nba": "OKC",
+     "positions": "C",
+     "value": 988.9,
+     "status": "O"
+    },
+    {
+     "name": "Shaedon Sharpe",
+     "nba": "POR",
+     "positions": "PG/SG",
+     "value": 246.0,
+     "status": "O"
+    },
+    {
+     "name": "Yanic Konan Niederhäuser",
+     "nba": "LAC",
+     "positions": "C",
+     "value": 99.4,
+     "status": "O"
+    },
+    {
+     "name": "Allen Graves",
+     "nba": "TOR",
+     "positions": "PF",
+     "value": 94.5
+    },
+    {
+     "name": "Carter Bryant",
+     "nba": "SAS",
+     "positions": "SF/PF",
+     "value": 85.0
+    },
+    {
+     "name": "Nikola Jović",
+     "nba": "MIA",
+     "positions": "PF/C",
+     "value": 78.7
+    },
+    {
+     "name": "Thomas Sorber",
+     "nba": "OKC",
+     "positions": "C",
+     "value": 66.0,
+     "status": "O"
+    },
+    {
+     "name": "Amari Williams",
+     "nba": "BOS",
+     "positions": "C",
+     "value": 60.5
+    },
+    {
+     "name": "Rayan Rupert",
+     "nba": "PHI",
+     "positions": "SG/SF",
+     "value": 58.8
+    },
+    {
+     "name": "Emanuel Sharp",
+     "nba": "SAC",
+     "positions": "SG",
+     "value": 56.3
+    },
+    {
+     "name": "Isaiah Evans",
+     "nba": "MIN",
+     "positions": "SG",
+     "value": 55.4
+    },
+    {
+     "name": "Jordan Miller",
+     "nba": "LAC",
+     "positions": "SG/SF",
+     "value": 51.2,
+     "status": "O"
+    },
+    {
+     "name": "Spencer Jones",
+     "nba": "DEN",
+     "positions": "SF/PF",
+     "value": 47.1
+    },
+    {
+     "name": "Precious Achiuwa",
+     "nba": "SAC",
+     "positions": "PF/C",
+     "value": 44.2
+    },
+    {
+     "name": "Jordan Goodwin",
+     "nba": "PHX",
+     "positions": "PG/SG",
+     "value": 38.6
+    },
+    {
+     "name": "Steven Adams",
+     "nba": "HOU",
+     "positions": "C",
+     "value": 33.6,
+     "status": "O"
+    },
+    {
+     "name": "Micah Peavy",
+     "nba": "OKC",
+     "positions": "SF/PF",
+     "value": 25.7
+    },
+    {
+     "name": "Mario Hezonja",
+     "nba": "CLE",
+     "positions": "SF/PF",
+     "value": null
+    }
+   ]
+  },
+  {
+   "team_id": "12",
+   "name": "Wood Da God",
+   "mine": false,
+   "players": [
+    {
+     "name": "Cooper Flagg",
+     "nba": "DAL",
+     "positions": "SG/SF/PF",
+     "value": 7060.2
+    },
+    {
+     "name": "AJ Dybantsa",
+     "nba": "WAS",
+     "positions": "SF",
+     "value": 3429.4
+    },
+    {
+     "name": "Keaton Wagler",
+     "nba": "LAC",
+     "positions": "SG",
+     "value": 2357.3
+    },
+    {
+     "name": "Nickeil Alexander-Walker",
+     "nba": "ATL",
+     "positions": "PG/SG",
+     "value": 1897.6
+    },
+    {
+     "name": "Reed Sheppard",
+     "nba": "HOU",
+     "positions": "PG/SG",
+     "value": 1334.7
+    },
+    {
+     "name": "Morez Johnson Jr.",
+     "nba": "DAL",
+     "positions": "PF",
+     "value": 969.8
+    },
+    {
+     "name": "RJ Barrett",
+     "nba": "TOR",
+     "positions": "SG/SF/PF",
+     "value": 523.5,
+     "status": "O"
+    },
+    {
+     "name": "Miles Bridges",
+     "nba": "PHX",
+     "positions": "PF",
+     "value": 385.8
+    },
+    {
+     "name": "Cason Wallace",
+     "nba": "OKC",
+     "positions": "PG/SG/SF",
+     "value": 353.3,
+     "status": "O"
+    },
+    {
+     "name": "Jaylin Williams",
+     "nba": "OKC",
+     "positions": "PF/C",
+     "value": 131.1,
+     "status": "O"
+    },
+    {
+     "name": "Jayden Quaintance",
+     "nba": "SAS",
+     "positions": "PF",
+     "value": 98.3,
+     "status": "O"
+    },
+    {
+     "name": "Isaiah Stewart",
+     "nba": "MEM",
+     "positions": "PF/C",
+     "value": 92.4
+    },
+    {
+     "name": "Rasheer Fleming",
+     "nba": "PHX",
+     "positions": "PF/C",
+     "value": 83.7
+    },
+    {
+     "name": "Ziaire Williams",
+     "nba": "LAL",
+     "positions": "SG/SF",
+     "value": 81.4
+    },
+    {
+     "name": "Mo Bamba",
+     "nba": "UTA",
+     "positions": "C",
+     "value": 77.0
+    },
+    {
+     "name": "Hugo González",
+     "nba": "BOS",
+     "positions": "SG/SF",
+     "value": 73.3
+    },
+    {
+     "name": "Jay Huff",
+     "nba": "IND",
+     "positions": "C",
+     "value": 70.0
+    },
+    {
+     "name": "Scotty Pippen Jr.",
+     "nba": "MEM",
+     "positions": "PG",
+     "value": 61.3,
+     "status": "O"
+    },
+    {
+     "name": "Baba Miller",
+     "nba": "LAC",
+     "positions": "PF",
+     "value": 60.4
+    },
+    {
+     "name": "Tyrese Proctor",
+     "nba": "CLE",
+     "positions": "PG/SG",
+     "value": 59.2
+    },
+    {
+     "name": "Nikola Topić",
+     "nba": "OKC",
+     "positions": "PG",
+     "value": 46.3,
+     "status": "O"
+    },
+    {
+     "name": "Baylor Scheierman",
+     "nba": "BOS",
+     "positions": "SG/SF",
+     "value": 41.7
+    },
+    {
+     "name": "Javon Small",
+     "nba": "MEM",
+     "positions": "PG/SG",
+     "value": 20.8
+    },
+    {
+     "name": "Tristan Vukcevic",
+     "nba": "WAS",
+     "positions": "C",
+     "value": 2.6,
+     "status": "O"
+    },
+    {
+     "name": "Jaron Pierre Jr.",
+     "nba": "NOP",
+     "positions": "SG",
+     "value": null
+    }
+   ]
+  },
+  {
+   "team_id": "13",
+   "name": "KATSoutofTOWN",
+   "mine": false,
+   "players": [
+    {
+     "name": "Trae Young",
+     "nba": "WAS",
+     "positions": "PG",
+     "value": 3425.9
+    },
+    {
+     "name": "Matas Buzelis",
+     "nba": "CHI",
+     "positions": "SF/PF",
+     "value": 2415.1
+    },
+    {
+     "name": "Zach Edey",
+     "nba": "MEM",
+     "positions": "C",
+     "value": 2331.8,
+     "status": "O"
+    },
+    {
+     "name": "Naz Reid",
+     "nba": "CHA",
+     "positions": "PF/C",
+     "value": 1587.1
+    },
+    {
+     "name": "Coby White",
+     "nba": "CHA",
+     "positions": "PG/SG",
+     "value": 942.9
+    },
+    {
+     "name": "Toumani Camara",
+     "nba": "POR",
+     "positions": "SF/PF",
+     "value": 791.2
+    },
+    {
+     "name": "Nate Ament",
+     "nba": "MIL",
+     "positions": "SF",
+     "value": 568.6
+    },
+    {
+     "name": "Mark Williams",
+     "nba": "PHX",
+     "positions": "C",
+     "value": 538.2,
+     "status": "O"
+    },
+    {
+     "name": "Moussa Diabaté",
+     "nba": "CHA",
+     "positions": "C",
+     "value": 293.8
+    },
+    {
+     "name": "Neemias Queta",
+     "nba": "BOS",
+     "positions": "C",
+     "value": 86.1
+    },
+    {
+     "name": "Duncan Robinson",
+     "nba": "DET",
+     "positions": "SG/SF",
+     "value": 83.4,
+     "status": "O"
+    },
+    {
+     "name": "Kevin Porter Jr.",
+     "nba": "ORL",
+     "positions": "PG/SG",
+     "value": 82.9,
+     "status": "O"
+    },
+    {
+     "name": "Jevon Carter",
+     "nba": "ORL",
+     "positions": "PG/SG",
+     "value": 78.0
+    },
+    {
+     "name": "Tristan da Silva",
+     "nba": "ORL",
+     "positions": "SF/PF",
+     "value": 66.6
+    },
+    {
+     "name": "Taylor Hendricks",
+     "nba": "MEM",
+     "positions": "PF/C",
+     "value": 66.2
+    },
+    {
+     "name": "Henri Veesaar",
+     "nba": "ATL",
+     "positions": "C",
+     "value": 61.4,
+     "status": "OFS"
+    },
+    {
+     "name": "Tyler Bilodeau",
+     "nba": "BKN",
+     "positions": "PF",
+     "value": 58.6
+    },
+    {
+     "name": "Jaden Ivey",
+     "nba": "CHI",
+     "positions": "PG/SG",
+     "value": 47.5,
+     "status": "NA"
+    },
+    {
+     "name": "Tre Jones",
+     "nba": "CHI",
+     "positions": "PG/SG",
+     "value": 41.6
+    },
+    {
+     "name": "Sam Hauser",
+     "nba": "BOS",
+     "positions": "SF/PF",
+     "value": 35.8
+    },
+    {
+     "name": "Klay Thompson",
+     "nba": "MIA",
+     "positions": "SG/SF",
+     "value": 33.9
+    },
+    {
+     "name": "Ron Harper Jr.",
+     "nba": "BOS",
+     "positions": "SF",
+     "value": 16.7
+    },
+    {
+     "name": "Jamal Cain",
+     "nba": "ORL",
+     "positions": "SG/SF",
+     "value": null
+    },
+    {
+     "name": "Trey Kaufman-Renn",
+     "nba": "MIN",
+     "positions": "PF",
+     "value": null,
+     "status": "NA"
+    },
+    {
+     "name": "Grant Williams",
+     "nba": "CHA",
+     "positions": "PF/C",
+     "value": null
+    }
+   ]
+  },
+  {
+   "team_id": "14",
+   "name": "CHAMPIONSHIP INC",
+   "mine": false,
+   "players": [
+    {
+     "name": "Karl-Anthony Towns",
+     "nba": "NYK",
+     "positions": "PF/C",
+     "value": 3488.9
+    },
+    {
+     "name": "Dejounte Murray",
+     "nba": "NOP",
+     "positions": "PG/SG",
+     "value": 1779.2,
+     "status": "O"
+    },
+    {
+     "name": "Kevin Durant",
+     "nba": "HOU",
+     "positions": "SG/SF/PF",
+     "value": 1621.8
+    },
+    {
+     "name": "Derrick White",
+     "nba": "BOS",
+     "positions": "PG/SG",
+     "value": 1559.8
+    },
+    {
+     "name": "Zion Williamson",
+     "nba": "NOP",
+     "positions": "PF/C",
+     "value": 1502.4,
+     "status": "O"
+    },
+    {
+     "name": "Brandon Ingram",
+     "nba": "LAC",
+     "positions": "SG/SF/PF",
+     "value": 1453.9
+    },
+    {
+     "name": "Ace Bailey",
+     "nba": "UTA",
+     "positions": "SF/PF",
+     "value": 944.0
+    },
+    {
+     "name": "Ryan Rollins",
+     "nba": "MIL",
+     "positions": "PG/SG",
+     "value": 696.7
+    },
+    {
+     "name": "Ayo Dosunmu",
+     "nba": "MIN",
+     "positions": "PG/SG",
+     "value": 499.2
+    },
+    {
+     "name": "Scoot Henderson",
+     "nba": "POR",
+     "positions": "PG",
+     "value": 182.7
+    },
+    {
+     "name": "Rui Hachimura",
+     "nba": "LAC",
+     "positions": "SF/PF",
+     "value": 98.9
+    },
+    {
+     "name": "Deandre Ayton",
+     "nba": "WAS",
+     "positions": "C",
+     "value": 97.6
+    },
+    {
+     "name": "Aaron Nesmith",
+     "nba": "IND",
+     "positions": "SG/SF",
+     "value": 93.4
+    },
+    {
+     "name": "Isaiah Collier",
+     "nba": "UTA",
+     "positions": "PG/SG",
+     "value": 85.3
+    },
+    {
+     "name": "Nique Clifford",
+     "nba": "OKC",
+     "positions": "SG/SF",
+     "value": 81.0
+    },
+    {
+     "name": "Jusuf Nurkić",
+     "nba": "UTA",
+     "positions": "C",
+     "value": 74.7
+    },
+    {
+     "name": "Joshua Jefferson",
+     "nba": "BKN",
+     "positions": "PF",
+     "value": 74.4
+    },
+    {
+     "name": "Alex Karaban",
+     "nba": "SAC",
+     "positions": "SF",
+     "value": 64.6
+    },
+    {
+     "name": "Draymond Green",
+     "nba": "GSW",
+     "positions": "PF/C",
+     "value": 64.2
+    },
+    {
+     "name": "Luke Kornet",
+     "nba": "SAS",
+     "positions": "C",
+     "value": 57.7
+    },
+    {
+     "name": "Noa Essengue",
+     "nba": "CHI",
+     "positions": "PF",
+     "value": 57.1
+    },
+    {
+     "name": "Walter Clayton Jr.",
+     "nba": "DAL",
+     "positions": "PG/SG",
+     "value": 54.1
+    },
+    {
+     "name": "Alex Caruso",
+     "nba": "OKC",
+     "positions": "SG/SF",
+     "value": 52.4
+    },
+    {
+     "name": "Kris Dunn",
+     "nba": "LAC",
+     "positions": "PG/SG",
+     "value": 34.8
+    },
+    {
+     "name": "Jabari Walker",
+     "nba": "PHI",
+     "positions": "PF",
+     "value": null
+    }
+   ]
+  },
+  {
+   "team_id": "15",
+   "name": "The Freaky Unibrow",
+   "mine": false,
+   "players": [
+    {
+     "name": "Giannis Antetokounmpo",
+     "nba": "MIA",
+     "positions": "PF/C",
+     "value": 4072.5
+    },
+    {
+     "name": "Jamal Murray",
+     "nba": "DEN",
+     "positions": "PG",
+     "value": 3342.6
+    },
+    {
+     "name": "Anthony Davis",
+     "nba": "WAS",
+     "positions": "PF/C",
+     "value": 2158.8
+    },
+    {
+     "name": "Immanuel Quickley",
+     "nba": "TOR",
+     "positions": "PG/SG",
+     "value": 1821.2
+    },
+    {
+     "name": "Davion Mitchell",
+     "nba": "MIA",
+     "positions": "PG",
+     "value": 1228.8
+    },
+    {
+     "name": "Fred VanVleet",
+     "nba": "HOU",
+     "positions": "PG",
+     "value": 1092.0
+    },
+    {
+     "name": "Jarrett Allen",
+     "nba": "CLE",
+     "positions": "C",
+     "value": 832.3
+    },
+    {
+     "name": "Rudy Gobert",
+     "nba": "MIN",
+     "positions": "C",
+     "value": 713.2,
+     "status": "Q"
+    },
+    {
+     "name": "Myles Turner",
+     "nba": "MIL",
+     "positions": "C",
+     "value": 647.3,
+     "status": "O"
+    },
+    {
+     "name": "Norman Powell",
+     "nba": "CHI",
+     "positions": "SG/SF",
+     "value": 614.2,
+     "status": "O"
+    },
+    {
+     "name": "Zaccharie Risacher",
+     "nba": "DAL",
+     "positions": "SF/PF",
+     "value": 237.4
+    },
+    {
+     "name": "Jakob Poeltl",
+     "nba": "TOR",
+     "positions": "C",
+     "value": 96.6
+    },
+    {
+     "name": "DeMar DeRozan",
+     "nba": "DEN",
+     "positions": "SF/PF",
+     "value": 93.5
+    },
+    {
+     "name": "Daniss Jenkins",
+     "nba": "DET",
+     "positions": "PG/SG",
+     "value": 91.0
+    },
+    {
+     "name": "Dillon Brooks",
+     "nba": "PHX",
+     "positions": "SF/PF",
+     "value": 89.0
+    },
+    {
+     "name": "Ronald Holland II",
+     "nba": "DET",
+     "positions": "SF/PF",
+     "value": 81.6
+    },
+    {
+     "name": "Jrue Holiday",
+     "nba": "POR",
+     "positions": "PG/SG",
+     "value": 73.9
+    },
+    {
+     "name": "Kelly Oubre Jr.",
+     "nba": "IND",
+     "positions": "SF/PF",
+     "value": 71.7
+    },
+    {
+     "name": "Dalton Knecht",
+     "nba": "NYK",
+     "positions": "SG/SF",
+     "value": 63.5
+    },
+    {
+     "name": "Bradley Beal",
+     "nba": "LAC",
+     "positions": "SG/SF",
+     "value": 52.6,
+     "status": "O"
+    },
+    {
+     "name": "Caris LeVert",
+     "nba": "MIL",
+     "positions": "SG/SF",
+     "value": 48.0
+    },
+    {
+     "name": "Gary Payton II",
+     "nba": "GSW",
+     "positions": "SG/SF",
+     "value": 42.3
+    },
+    {
+     "name": "Al Horford",
+     "nba": "GSW",
+     "positions": "PF/C",
+     "value": 35.4
+    },
+    {
+     "name": "Alijah Martin",
+     "nba": "TOR",
+     "positions": "PG/SG",
+     "value": null
+    },
+    {
+     "name": "Javonte Green",
+     "nba": "DET",
+     "positions": "SG/SF",
+     "value": null
+    }
+   ]
+  },
+  {
+   "team_id": "16",
+   "name": "Lsheqi's Legit Team",
+   "mine": false,
+   "players": [
+    {
+     "name": "Nikola Jokić",
+     "nba": "DEN",
+     "positions": "C",
+     "value": 5747.9
+    },
+    {
+     "name": "Pascal Siakam",
+     "nba": "IND",
+     "positions": "PF/C",
+     "value": 2124.4
+    },
+    {
+     "name": "Kawhi Leonard",
+     "nba": "TOR",
+     "positions": "SG/SF/PF",
+     "value": 1341.4,
+     "status": "O"
+    },
+    {
+     "name": "Kyshawn George",
+     "nba": "WAS",
+     "positions": "SG/SF/PF",
+     "value": 1296.3
+    },
+    {
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "positions": "C",
+     "value": 1120.9,
+     "status": "Q"
+    },
+    {
+     "name": "Zach LaVine",
+     "nba": "SAC",
+     "positions": "PG/SG/SF",
+     "value": 731.9,
+     "status": "O"
+    },
+    {
+     "name": "Maxime Raynaud",
+     "nba": "SAC",
+     "positions": "C",
+     "value": 198.6,
+     "status": "O"
+    },
+    {
+     "name": "Ryan Kalkbrenner",
+     "nba": "CHA",
+     "positions": "C",
+     "value": 100.0
+    },
+    {
+     "name": "CJ McCollum",
+     "nba": "ATL",
+     "positions": "PG/SG",
+     "value": 97.8,
+     "status": "O"
+    },
+    {
+     "name": "Collin Gillespie",
+     "nba": "PHX",
+     "positions": "PG/SG",
+     "value": 96.5
+    },
+    {
+     "name": "John Collins",
+     "nba": "DET",
+     "positions": "PF/C",
+     "value": 96.0
+    },
+    {
+     "name": "Anfernee Simons",
+     "nba": "PHI",
+     "positions": "PG/SG",
+     "value": 91.1
+    },
+    {
+     "name": "Aaron Gordon",
+     "nba": "DEN",
+     "positions": "PF/C",
+     "value": 90.7
+    },
+    {
+     "name": "Damian Lillard",
+     "nba": "POR",
+     "positions": "PG",
+     "value": 89.8,
+     "status": "O"
+    },
+    {
+     "name": "Tobias Harris",
+     "nba": "SAS",
+     "positions": "PF",
+     "value": 77.6,
+     "status": "O"
+    },
+    {
+     "name": "Nikola Vučević",
+     "nba": "ORL",
+     "positions": "C",
+     "value": 73.7
+    },
+    {
+     "name": "Gary Trent Jr.",
+     "nba": "MIL",
+     "positions": "SG/SF",
+     "value": 49.4
+    },
+    {
+     "name": "Dennis Schröder",
+     "nba": "CHA",
+     "positions": "PG/SG",
+     "value": 48.2,
+     "status": "O"
+    },
+    {
+     "name": "Johnny Furphy",
+     "nba": "IND",
+     "positions": "SG/SF",
+     "value": 45.9,
+     "status": "O"
+    },
+    {
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "positions": "C",
+     "value": 34.4
+    },
+    {
+     "name": "T.J. McConnell",
+     "nba": "IND",
+     "positions": "PG",
+     "value": 33.1
+    },
+    {
+     "name": "Asa Newell",
+     "nba": "ATL",
+     "positions": "PF/C",
+     "value": 26.9,
+     "status": "O"
+    },
+    {
+     "name": "Mouhamed Gueye",
+     "nba": "ATL",
+     "positions": "PF/C",
+     "value": 12.7,
+     "status": "O"
+    },
+    {
+     "name": "Matisse Thybulle",
+     "nba": "LAL",
+     "positions": "SG/SF",
+     "value": 10.6
+    },
+    {
+     "name": "Georges Niang",
+     "nba": "GSW",
+     "positions": "PF",
+     "value": null
+    }
+   ]
+  }
+ ]
+}
