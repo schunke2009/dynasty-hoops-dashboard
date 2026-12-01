@@ -8,20 +8,23 @@ name: Wire watch
 # falls back to the brownie monitor's ALERT_WEBHOOK / Pushover) and as a
 # GitHub issue.
 #
-# One run stays alive for the whole slate, so alert speed does not depend on
-# GitHub's cron, which only has to start it once. The schedule fires twice an
-# hour anyway: a run that finds no game within 45 minutes exits in seconds,
-# and one that arrives while another is watching waits its turn and then
-# takes over, which is also how a slate longer than the job limit is covered.
-#
-# NOTE: GitHub only runs `schedule` triggers from the DEFAULT branch. Until
-# this file is on `main`, start it with the "Run workflow" button.
+# How it gets started. GitHub's cron cannot be trusted with this: in its first
+# two days it fired four times, all between 2:30am and 5am Eastern, and never
+# once during a game. So the real starter is the daily roster refresh: when
+# that task commits tools/wire_rosters.json to main, the push starts a watcher.
+# That run waits for the first tip, watches until the job limit, and then
+# starts its own successor, repeating until the last game is final. The cron
+# entries stay as a backup; a cron run that finds no game within 45 minutes
+# exits in seconds, and concurrency keeps to one watcher at a time.
 #
 # Rosters come from tools/wire_rosters.json. That file is refreshed through the
 # Yahoo connection in a Claude session (/wire-watch), not here: a pickup made
 # after the last refresh still looks available.
 
 on:
+  push:
+    branches: [main]
+    paths: ['tools/wire_rosters.json']
   schedule:
     # Noon to 1am Eastern (17:00-06:00 UTC), off the :00/:30 pile-up.
     - cron: '9 17-23,0-6 * * *'
@@ -42,6 +45,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: write   # lets a run start its own successor
 
 concurrency:
   group: wire-watch
@@ -55,6 +59,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Watch the wire
+        id: watch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           WIRE_ALERT_POINTS: ${{ inputs.alert_points || vars.WIRE_ALERT_POINTS || '15' }}
@@ -62,6 +67,10 @@ jobs:
           WIRE_ALERT_MINUTES: ${{ vars.WIRE_ALERT_MINUTES || '28' }}
           WIRE_ALERT_FP: ${{ vars.WIRE_ALERT_FP || '28' }}
           ONCE: ${{ inputs.once == true && '--once' || '' }}
+          # Cron runs give up when the next tip is far off (another slot is
+          # coming). A run started by the roster push or by hand is the only
+          # one coming, so it waits for the games instead.
+          WIRE_IDLE_EXIT_MINUTES: ${{ github.event_name == 'schedule' && '45' || '720' }}
           # Its own webhook (e.g. a Discord channel), so basketball alerts do
           # not have to share a channel with the brownie monitor. Falls back
           # to the shared one. WIRE_DISCORD_MENTION is a Discord user ID to @.
@@ -72,3 +81,11 @@ jobs:
           PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
           PUSHOVER_PRIORITY: ${{ vars.PUSHOVER_PRIORITY }}
         run: python3 -u tools/wire_watch.py --watch $ONCE
+
+      # Workflow-dispatch is the one event a run is allowed to raise for its
+      # own workflow. Only happens when the watcher ran out of clock mid-slate.
+      - name: Hand over to the next run
+        if: ${{ steps.watch.outputs.more == 'true' && inputs.once != true }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/wire-watch.yml/dispatches" -f ref=main

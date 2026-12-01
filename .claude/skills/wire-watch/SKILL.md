@@ -59,7 +59,10 @@ rest.
 GitHub: one poll a minute while games are live, one alert per player per night
 at 15 points, a 10-5-5 line, 28 minutes (or a pace for 32 after halftime) or
 28 fantasy points (repo variables `WIRE_ALERT_POINTS`, `WIRE_ALERT_LINE`,
-`WIRE_ALERT_MINUTES`, `WIRE_ALERT_FP`). It reads the committed roster cache, so after refreshing the
+`WIRE_ALERT_MINUTES`, `WIRE_ALERT_FP`). GitHub's cron is too unreliable to start it, so a push of
+`tools/wire_rosters.json` to `main` (the daily "Refresh wire rosters" task) is
+what starts each night's watcher; it then re-dispatches itself until the slate
+is final. It reads the committed roster cache, so after refreshing the
 cache, commit and get it onto the default branch or the alerts keep using the
 old one.
 

@@ -375,6 +375,14 @@ def send_alert(p, day, why, age):
     notify.open_issue(title, body)
 
 
+def set_output(key, value):
+    """Tell the workflow something (no-op outside GitHub Actions)."""
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write("%s=%s\n" % (key, value))
+
+
 def watch(args, roster_data, owned, age):
     deadline = time.time() + args.max_hours * 3600
     alerted, seeded_day = set(), None
@@ -443,7 +451,10 @@ def watch(args, roster_data, owned, age):
         if args.once:
             return
         time.sleep(args.interval)
-    print("Hit the %.1fh limit; the next scheduled run takes over." % args.max_hours)
+    # The loop only keeps going while games are live or still to come, so
+    # running out of clock means the slate is unfinished: ask for a successor.
+    print("Hit the %.1fh limit with games still to play; handing over." % args.max_hours)
+    set_output("more", "true")
 
 
 def load_values(path):
@@ -479,7 +490,8 @@ def main():
                     default=float(os.environ.get("WIRE_ALERT_FP") or 28))
     ap.add_argument("--interval", type=int, default=60, help="seconds between polls")
     ap.add_argument("--max-hours", type=float, default=5.5)
-    ap.add_argument("--idle-exit-minutes", type=float, default=45,
+    ap.add_argument("--idle-exit-minutes", type=float,
+                    default=float(os.environ.get("WIRE_IDLE_EXIT_MINUTES") or 45),
                     help="quit instead of waiting when the next tip is further off")
     args = ap.parse_args()
 
