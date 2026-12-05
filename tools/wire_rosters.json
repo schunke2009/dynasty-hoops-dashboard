@@ -1,8 +1,8 @@
 {
   "league": "Hoops 16 Team Dynasty",
   "league_id": "223886",
-  "as_of": "2026-12-04 15:42",
-  "fetched_at": "2026-12-04T20:46:50Z",
+  "as_of": "2026-12-05 15:42",
+  "fetched_at": "2026-12-05T20:46:42Z",
   "teams": [
     {
       "team_id": "1",
@@ -146,8 +146,7 @@
           "name": "Ebuka Okorie",
           "nba": "DET",
           "positions": "PG",
-          "value": 77.7,
-          "status": "O"
+          "value": 77.7
         },
         {
           "name": "Mitchell Robinson",
@@ -298,7 +297,8 @@
           "name": "Luguentz Dort",
           "nba": "ATL",
           "positions": "SG/SF",
-          "value": 50
+          "value": 50,
+          "status": "Q"
         },
         {
           "name": "Brandon Williams",
@@ -380,7 +380,7 @@
           "nba": "NOP",
           "positions": "SG/SF",
           "value": 99.4,
-          "status": "Q"
+          "status": "P"
         },
         {
           "name": "Jalen Smith",
@@ -499,8 +499,7 @@
           "name": "Scottie Barnes",
           "nba": "TOR",
           "positions": "SF/PF/C",
-          "value": 4862.1,
-          "status": "Q"
+          "value": 4862.1
         },
         {
           "name": "Jalen Duren",
@@ -1082,9 +1081,9 @@
           "value": 5.7
         },
         {
-          "name": "Leaky Black",
-          "nba": "SAC",
-          "positions": "SF/PF",
+          "name": "Elijah Harkless",
+          "nba": "DET",
+          "positions": "PG/SG",
           "value": null
         },
         {
@@ -1094,15 +1093,15 @@
           "value": null
         },
         {
-          "name": "Jamison Battle",
-          "nba": "TOR",
+          "name": "Leaky Black",
+          "nba": "SAC",
           "positions": "SF/PF",
           "value": null
         },
         {
-          "name": "Elijah Harkless",
-          "nba": "DET",
-          "positions": "PG/SG",
+          "name": "Jamison Battle",
+          "nba": "TOR",
+          "positions": "SF/PF",
           "value": null
         },
         {
@@ -1421,7 +1420,7 @@
           "nba": "DAL",
           "positions": "SF/PF",
           "value": 29.7,
-          "status": "D"
+          "status": "O"
         },
         {
           "name": "AJ Green",
@@ -1568,8 +1567,7 @@
           "name": "Tobi Lawal",
           "nba": "DAL",
           "positions": "PF",
-          "value": null,
-          "status": "O"
+          "value": null
         }
       ]
     },
@@ -1625,8 +1623,7 @@
           "name": "Collin Murray-Boyles",
           "nba": "TOR",
           "positions": "PF/C",
-          "value": 1322.2,
-          "status": "Q"
+          "value": 1322.2
         },
         {
           "name": "Allen Graves",
@@ -2104,7 +2101,7 @@
           "nba": "LAC",
           "positions": "SG/SF/PF",
           "value": 1333.6,
-          "status": "Q"
+          "status": "P"
         },
         {
           "name": "Ayo Dosunmu",
@@ -2250,8 +2247,7 @@
           "name": "Immanuel Quickley",
           "nba": "TOR",
           "positions": "PG/SG",
-          "value": 1784.6,
-          "status": "Q"
+          "value": 1784.6
         },
         {
           "name": "Davion Mitchell",
@@ -2263,8 +2259,7 @@
           "name": "Fred VanVleet",
           "nba": "HOU",
           "positions": "PG",
-          "value": 962.9,
-          "status": "P"
+          "value": 962.9
         },
         {
           "name": "Jarrett Allen",
@@ -2333,7 +2328,8 @@
           "name": "Jrue Holiday",
           "nba": "POR",
           "positions": "PG/SG",
-          "value": 72
+          "value": 72,
+          "status": "Q"
         },
         {
           "name": "Kelly Oubre Jr.",
@@ -2516,8 +2512,7 @@
           "name": "Johnny Furphy",
           "nba": "IND",
           "positions": "SG/SF",
-          "value": 41.6,
-          "status": "O"
+          "value": 41.6
         },
         {
           "name": "T.J. McConnell",
