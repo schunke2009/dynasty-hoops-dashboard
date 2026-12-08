@@ -1,8 +1,8 @@
 {
   "league": "Hoops 16 Team Dynasty",
   "league_id": "223886",
-  "as_of": "2026-12-07 15:42",
-  "fetched_at": "2026-12-07T20:46:38Z",
+  "as_of": "2026-12-08 15:42",
+  "fetched_at": "2026-12-08T20:46:55Z",
   "teams": [
     {
       "team_id": "1",
@@ -107,8 +107,7 @@
           "name": "Pelle Larsson",
           "nba": "MIA",
           "positions": "SG/SF",
-          "value": 94.4,
-          "status": "P"
+          "value": 94.4
         },
         {
           "name": "Leonard Miller",
@@ -215,7 +214,8 @@
           "name": "Ty Jerome",
           "nba": "MEM",
           "positions": "PG/SG",
-          "value": 1456.4
+          "value": 1456.4,
+          "status": "O"
         },
         {
           "name": "Mikal Bridges",
@@ -353,7 +353,8 @@
           "name": "Josh Giddey",
           "nba": "CHI",
           "positions": "PG/SG",
-          "value": 3047.5
+          "value": 3047.5,
+          "status": "Q"
         },
         {
           "name": "Lauri Markkanen",
@@ -1061,6 +1062,12 @@
           "value": 52.5
         },
         {
+          "name": "Corey Kispert",
+          "nba": "ATL",
+          "positions": "SG/SF",
+          "value": 21.7
+        },
+        {
           "name": "Dominick Barlow",
           "nba": "PHI",
           "positions": "PF/C",
@@ -1088,12 +1095,6 @@
           "name": "Jalen Slawson",
           "nba": "IND",
           "positions": "SF/PF",
-          "value": null
-        },
-        {
-          "name": "Trendon Watford",
-          "nba": "NOP",
-          "positions": "PF",
           "value": null
         },
         {
@@ -1292,8 +1293,7 @@
           "name": "Stephen Curry",
           "nba": "GSW",
           "positions": "PG",
-          "value": 1943.6,
-          "status": "O"
+          "value": 1943.6
         },
         {
           "name": "Paul George",
@@ -1447,7 +1447,8 @@
           "name": "Cedric Coward",
           "nba": "MEM",
           "positions": "SG/SF",
-          "value": 940.6
+          "value": 940.6,
+          "status": "Q"
         },
         {
           "name": "Christian Braun",
@@ -1478,7 +1479,7 @@
           "nba": "NOP",
           "positions": "SG/SF",
           "value": 86,
-          "status": "O"
+          "status": "Q"
         },
         {
           "name": "Labaron Philon Jr.",
@@ -1509,7 +1510,7 @@
           "nba": "NOP",
           "positions": "PF/C",
           "value": 74.4,
-          "status": "O"
+          "status": "Q"
         },
         {
           "name": "Justin Edwards",
@@ -1928,8 +1929,7 @@
           "name": "Coby White",
           "nba": "CHA",
           "positions": "PG/SG",
-          "value": 870.3,
-          "status": "Q"
+          "value": 870.3
         },
         {
           "name": "Toumani Camara",
@@ -2009,7 +2009,8 @@
           "name": "Klay Thompson",
           "nba": "MIA",
           "positions": "SG/SF",
-          "value": 57.2
+          "value": 57.2,
+          "status": "Q"
         },
         {
           "name": "Tyler Bilodeau",
@@ -2037,12 +2038,6 @@
           "value": 15.4
         },
         {
-          "name": "Grant Williams",
-          "nba": "CHA",
-          "positions": "PF/C",
-          "value": null
-        },
-        {
           "name": "Trey Kaufman-Renn",
           "nba": "MIN",
           "positions": "PF",
@@ -2053,6 +2048,12 @@
           "name": "Jamal Cain",
           "nba": "ORL",
           "positions": "SG/SF",
+          "value": null
+        },
+        {
+          "name": "Grant Williams",
+          "nba": "CHA",
+          "positions": "PF/C",
           "value": null
         }
       ]
@@ -2176,7 +2177,8 @@
           "name": "Luke Kornet",
           "nba": "SAS",
           "positions": "C",
-          "value": 54.9
+          "value": 54.9,
+          "status": "O"
         },
         {
           "name": "Noa Essengue",
@@ -2359,7 +2361,7 @@
           "nba": "GSW",
           "positions": "SG/SF",
           "value": 44.1,
-          "status": "O"
+          "status": "Q"
         },
         {
           "name": "Al Horford",
