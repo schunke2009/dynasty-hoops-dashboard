@@ -1,13 +1,13 @@
 {
-  "changed_at": "2026-12-06T22:24:28+00:00",
+  "changed_at": "2026-12-09T01:20:38+00:00",
   "consecutive_fetch_failures": 0,
   "consecutive_not_found": 0,
-  "consecutive_wrong_location": 4,
-  "last_checked": "2026-12-08T04:39:42+00:00",
+  "consecutive_wrong_location": 0,
+  "last_checked": "2026-12-09T01:20:38+00:00",
   "location_reported": false,
-  "snippet": "[text marker: temporarily unavailable] Brunch Cheesecakes & Specialty Desserts View All Cheesecakes & Specialty Desserts (43) Cheesecakes & Specialty Desserts Peppermint Stick Chocolate Swirl Cheesecake (Temporarily Unavailable) $13.95 Peppermint Swirled with White and Dark Chocolate Cheesecake All on a Delicious Mint Chocolate Brownie Brownie Crunch Choc-a-Lot Cheesecake $13.50 Milk and White Chocolate Marbled Cheesecake on a Crunchy Toffee Brownie Original $11.50 The One that Started it All! O",
+  "snippet": "[text marker: temporarily unavailable] t in your refrigerator for approximately 3-5 hours to enjoy at home! All cheesecakes and specialty cakes come in 10-inch sizes, serving 12 \u2013 15 people. 10-Inch Peppermint Stick Chocolate Swirl Cheesecake (Temporarily Unavailable) $75.95 This cheesecake comes pre-sliced for your convenience. 10-Inch Brownie Crunch Choc-a-Lot Cheesecake $73.95 This cheesecake comes pre-sliced for your convenience. 10-Inch Original $69.95 This cheesecake comes unsliced so you ",
   "staleness_reported": false,
-  "state": "LOCATION_UNCONFIRMED",
+  "state": "SOLD_OUT",
   "stuck_reported": false,
   "url": "https://www.thecheesecakefactory.com/locations/natick-ma/menu"
 }
