@@ -1,8 +1,8 @@
 {
   "league": "Hoops 16 Team Dynasty",
   "league_id": "223886",
-  "as_of": "2026-12-08 15:42",
-  "fetched_at": "2026-12-08T20:46:55Z",
+  "as_of": "2026-12-09 15:42",
+  "fetched_at": "2026-12-09T20:46:48Z",
   "teams": [
     {
       "team_id": "1",
@@ -215,7 +215,7 @@
           "nba": "MEM",
           "positions": "PG/SG",
           "value": 1456.4,
-          "status": "O"
+          "status": "Q"
         },
         {
           "name": "Mikal Bridges",
@@ -354,7 +354,7 @@
           "nba": "CHI",
           "positions": "PG/SG",
           "value": 3047.5,
-          "status": "Q"
+          "status": "P"
         },
         {
           "name": "Lauri Markkanen",
@@ -479,7 +479,8 @@
           "name": "Luka Dončić",
           "nba": "LAL",
           "positions": "PG/SG",
-          "value": 8702.9
+          "value": 8702.9,
+          "status": "Q"
         },
         {
           "name": "Anthony Edwards",
@@ -640,7 +641,8 @@
           "name": "Austin Reaves",
           "nba": "LAL",
           "positions": "PG/SG/SF",
-          "value": 3777.9
+          "value": 3777.9,
+          "status": "Q"
         },
         {
           "name": "Keyonte George",
@@ -749,7 +751,8 @@
           "name": "Keldon Johnson",
           "nba": "SAS",
           "positions": "SF/PF",
-          "value": 60.9
+          "value": 60.9,
+          "status": "Q"
         },
         {
           "name": "Julian Champagnie",
@@ -1447,8 +1450,7 @@
           "name": "Cedric Coward",
           "nba": "MEM",
           "positions": "SG/SF",
-          "value": 940.6,
-          "status": "Q"
+          "value": 940.6
         },
         {
           "name": "Christian Braun",
@@ -1519,7 +1521,7 @@
           "value": 67.5
         },
         {
-          "name": "Bobby Portis Jr.",
+          "name": "Bobby Portis",
           "nba": "MIA",
           "positions": "PF/C",
           "value": 52
@@ -1585,7 +1587,8 @@
           "name": "Dylan Harper",
           "nba": "SAS",
           "positions": "PG/SG/SF",
-          "value": 4132.5
+          "value": 4132.5,
+          "status": "Q"
         },
         {
           "name": "Franz Wagner",
@@ -1860,8 +1863,7 @@
           "name": "Scotty Pippen Jr.",
           "nba": "MEM",
           "positions": "PG",
-          "value": 58.1,
-          "status": "O"
+          "value": 58.1
         },
         {
           "name": "Baba Miller",
@@ -2079,8 +2081,7 @@
           "name": "Dejounte Murray",
           "nba": "PHX",
           "positions": "PG/SG",
-          "value": 1411.8,
-          "status": "O"
+          "value": 1411.8
         },
         {
           "name": "Kevin Durant",
@@ -2178,7 +2179,7 @@
           "nba": "SAS",
           "positions": "C",
           "value": 54.9,
-          "status": "O"
+          "status": "Q"
         },
         {
           "name": "Noa Essengue",
@@ -2277,8 +2278,7 @@
           "name": "Norman Powell",
           "nba": "CHI",
           "positions": "SG/SF",
-          "value": 643,
-          "status": "O"
+          "value": 643
         },
         {
           "name": "Myles Turner",
@@ -2535,15 +2535,15 @@
           "status": "O"
         },
         {
-          "name": "Georges Niang",
-          "nba": "GSW",
-          "positions": "PF",
-          "value": null
-        },
-        {
           "name": "Thomas Bryant",
           "nba": "CLE",
           "positions": "C",
+          "value": null
+        },
+        {
+          "name": "Georges Niang",
+          "nba": "GSW",
+          "positions": "PF",
           "value": null
         }
       ]
