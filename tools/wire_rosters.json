@@ -1,8 +1,8 @@
 {
   "league": "Hoops 16 Team Dynasty",
   "league_id": "223886",
-  "as_of": "2026-12-12 15:42",
-  "fetched_at": "2026-12-12T20:46:43Z",
+  "as_of": "2026-12-13 15:42",
+  "fetched_at": "2026-12-13T20:46:39Z",
   "teams": [
     {
       "team_id": "1",
@@ -19,13 +19,15 @@
           "name": "Tyrese Haliburton",
           "nba": "IND",
           "positions": "PG/SG",
-          "value": 4688
+          "value": 4688,
+          "status": "O"
         },
         {
           "name": "Jalen Johnson",
           "nba": "ATL",
           "positions": "SF/PF",
-          "value": 4593.6
+          "value": 4593.6,
+          "status": "Q"
         },
         {
           "name": "Evan Mobley",
@@ -114,14 +116,14 @@
           "nba": "CHI",
           "positions": "SF/PF",
           "value": 93.4,
-          "status": "Q"
+          "status": "O"
         },
         {
           "name": "Paul Reed",
           "nba": "DET",
           "positions": "PF/C",
           "value": 91,
-          "status": "Q"
+          "status": "O"
         },
         {
           "name": "Ousmane Dieng",
@@ -207,8 +209,7 @@
           "name": "OG Anunoby",
           "nba": "NYK",
           "positions": "SF/PF",
-          "value": 1514.6,
-          "status": "Q"
+          "value": 1514.6
         },
         {
           "name": "Ty Jerome",
@@ -251,8 +252,7 @@
           "name": "Svi Mykhailiuk",
           "nba": "UTA",
           "positions": "SG/SF",
-          "value": 87.5,
-          "status": "O"
+          "value": 87.5
         },
         {
           "name": "Aaron Wiggins",
@@ -264,8 +264,7 @@
           "name": "Charles Bassey",
           "nba": "GSW",
           "positions": "C",
-          "value": 86.8,
-          "status": "Q"
+          "value": 86.8
         },
         {
           "name": "Jordan Poole",
@@ -566,7 +565,7 @@
           "nba": "MIN",
           "positions": "PF/C",
           "value": 238.3,
-          "status": "Q"
+          "status": "O"
         },
         {
           "name": "P.J. Washington",
@@ -578,8 +577,7 @@
           "name": "Craig Porter Jr.",
           "nba": "CLE",
           "positions": "PG/SG",
-          "value": 86.3,
-          "status": "Q"
+          "value": 86.3
         },
         {
           "name": "Jarace Walker",
@@ -620,17 +618,17 @@
           "value": 13.3
         },
         {
+          "name": "Kenrich Williams",
+          "nba": "OKC",
+          "positions": "PF/C",
+          "value": null
+        },
+        {
           "name": "Jaylen Clark",
           "nba": "MIN",
           "positions": "SG/SF",
           "value": null,
           "status": "O"
-        },
-        {
-          "name": "Kenrich Williams",
-          "nba": "OKC",
-          "positions": "PF/C",
-          "value": null
         }
       ]
     },
@@ -692,7 +690,8 @@
           "name": "Payton Pritchard",
           "nba": "BOS",
           "positions": "PG",
-          "value": 501.7
+          "value": 501.7,
+          "status": "O"
         },
         {
           "name": "Andrew Nembhard",
@@ -746,8 +745,7 @@
           "name": "Meleek Thomas",
           "nba": "CLE",
           "positions": "SG",
-          "value": 63.7,
-          "status": "Q"
+          "value": 63.7
         },
         {
           "name": "Keldon Johnson",
@@ -788,9 +786,9 @@
           "value": 33.2
         },
         {
-          "name": "Myron Gardner",
-          "nba": "MIA",
-          "positions": "SG/SF",
+          "name": "Tolu Smith",
+          "nba": "DET",
+          "positions": "C",
           "value": null
         }
       ]
@@ -804,7 +802,8 @@
           "name": "Victor Wembanyama",
           "nba": "SAS",
           "positions": "C",
-          "value": 10000
+          "value": 10000,
+          "status": "Q"
         },
         {
           "name": "Shai Gilgeous-Alexander",
@@ -837,7 +836,7 @@
           "nba": "SAS",
           "positions": "PG",
           "value": 1590.9,
-          "status": "Q"
+          "status": "O"
         },
         {
           "name": "James Harden",
@@ -1080,8 +1079,8 @@
           "value": 20.6
         },
         {
-          "name": "Ryan Nembhard",
-          "nba": "DEN",
+          "name": "Braden Smith",
+          "nba": "IND",
           "positions": "PG",
           "value": null
         },
@@ -1089,18 +1088,6 @@
           "name": "Jalen Slawson",
           "nba": "IND",
           "positions": "SF/PF",
-          "value": null
-        },
-        {
-          "name": "Braden Smith",
-          "nba": "IND",
-          "positions": "PG",
-          "value": null
-        },
-        {
-          "name": "Bryce McGowens",
-          "nba": "NOP",
-          "positions": "SG/SF",
           "value": null
         },
         {
@@ -1113,6 +1100,18 @@
           "name": "Leaky Black",
           "nba": "SAC",
           "positions": "SF/PF",
+          "value": null
+        },
+        {
+          "name": "Ryan Nembhard",
+          "nba": "DEN",
+          "positions": "PG",
+          "value": null
+        },
+        {
+          "name": "Zyon Pullin",
+          "nba": "MIN",
+          "positions": "PG/SG",
           "value": null
         }
       ]
@@ -1182,7 +1181,8 @@
           "name": "Keegan Murray",
           "nba": "SAC",
           "positions": "SF/PF",
-          "value": 941.3
+          "value": 941.3,
+          "status": "Q"
         },
         {
           "name": "Peyton Watson",
@@ -1218,8 +1218,7 @@
           "name": "De'Anthony Melton",
           "nba": "GSW",
           "positions": "PG/SG",
-          "value": 85.1,
-          "status": "P"
+          "value": 85.1
         },
         {
           "name": "Cameron Carr",
@@ -1266,16 +1265,16 @@
           "value": 55.5
         },
         {
-          "name": "Andre Drummond",
-          "nba": "NYK",
-          "positions": "C",
-          "value": 45.8
-        },
-        {
           "name": "Will Richard",
           "nba": "GSW",
           "positions": "SG/SF",
           "value": 16.7
+        },
+        {
+          "name": "Trendon Watford",
+          "nba": "NOP",
+          "positions": "PF",
+          "value": null
         }
       ]
     },
@@ -1306,13 +1305,15 @@
           "name": "Paul George",
           "nba": "BOS",
           "positions": "SF/PF",
-          "value": 953.2
+          "value": 953.2,
+          "status": "O"
         },
         {
           "name": "Isaiah Hartenstein",
           "nba": "OKC",
           "positions": "C",
-          "value": 714.2
+          "value": 714.2,
+          "status": "O"
         },
         {
           "name": "Josh Hart",
@@ -1466,7 +1467,7 @@
           "nba": "MIN",
           "positions": "SG/SF",
           "value": 92.2,
-          "status": "Q"
+          "status": "O"
         },
         {
           "name": "Andrew Wiggins",
@@ -1525,7 +1526,7 @@
           "value": 67.5
         },
         {
-          "name": "Bobby Portis Jr.",
+          "name": "Bobby Portis",
           "nba": "MIA",
           "positions": "PF/C",
           "value": 52
@@ -1591,13 +1592,15 @@
           "name": "Dylan Harper",
           "nba": "SAS",
           "positions": "PG/SG/SF",
-          "value": 4132.5
+          "value": 4132.5,
+          "status": "Q"
         },
         {
           "name": "Franz Wagner",
           "nba": "ORL",
           "positions": "SF/PF",
-          "value": 3427.5
+          "value": 3427.5,
+          "status": "Q"
         },
         {
           "name": "Stephon Castle",
@@ -1627,7 +1630,8 @@
           "name": "Collin Murray-Boyles",
           "nba": "TOR",
           "positions": "PF/C",
-          "value": 1300.4
+          "value": 1300.4,
+          "status": "O"
         },
         {
           "name": "Allen Graves",
@@ -1802,8 +1806,7 @@
           "name": "Jaylin Williams",
           "nba": "OKC",
           "positions": "PF/C",
-          "value": 128.1,
-          "status": "O"
+          "value": 128.1
         },
         {
           "name": "Jayden Quaintance",
@@ -1963,7 +1966,8 @@
           "name": "Neemias Queta",
           "nba": "BOS",
           "positions": "C",
-          "value": 263
+          "value": 263,
+          "status": "O"
         },
         {
           "name": "Duncan Robinson",
@@ -2045,12 +2049,6 @@
           "positions": "PF",
           "value": null,
           "status": "NA"
-        },
-        {
-          "name": "Jamal Cain",
-          "nba": "ORL",
-          "positions": "SG/SF",
-          "value": null
         },
         {
           "name": "Grant Williams",
@@ -2135,15 +2133,13 @@
           "name": "Jusuf Nurkić",
           "nba": "UTA",
           "positions": "C",
-          "value": 95.5,
-          "status": "Q"
+          "value": 95.5
         },
         {
           "name": "Deandre Ayton",
           "nba": "WAS",
           "positions": "C",
-          "value": 92.5,
-          "status": "Q"
+          "value": 92.5
         },
         {
           "name": "Aaron Nesmith",
@@ -2180,8 +2176,7 @@
           "name": "Luke Kornet",
           "nba": "SAS",
           "positions": "C",
-          "value": 54.9,
-          "status": "O"
+          "value": 54.9
         },
         {
           "name": "Noa Essengue",
@@ -2379,7 +2374,7 @@
           "nba": "DET",
           "positions": "SG/SF",
           "value": null,
-          "status": "Q"
+          "status": "O"
         }
       ]
     },
@@ -2423,8 +2418,7 @@
           "name": "Zach LaVine",
           "nba": "SAC",
           "positions": "PG/SG/SF",
-          "value": 627.9,
-          "status": "O"
+          "value": 627.9
         },
         {
           "name": "Collin Gillespie",
@@ -2506,7 +2500,7 @@
           "nba": "MIL",
           "positions": "SG/SF",
           "value": 42.9,
-          "status": "Q"
+          "status": "O"
         },
         {
           "name": "T.J. McConnell",
@@ -2535,15 +2529,15 @@
           "status": "O"
         },
         {
-          "name": "Georges Niang",
-          "nba": "GSW",
-          "positions": "PF",
-          "value": null
-        },
-        {
           "name": "Thomas Bryant",
           "nba": "CLE",
           "positions": "C",
+          "value": null
+        },
+        {
+          "name": "Georges Niang",
+          "nba": "GSW",
+          "positions": "PF",
           "value": null
         }
       ]
